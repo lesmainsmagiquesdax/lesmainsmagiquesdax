@@ -2057,7 +2057,7 @@ figure { margin: 0; }
   .encadre--papillons h3 { padding: 0 64px; }
 }
 /* Image « Comment se déroule une séance ? » : juste après la phrase « boussole du cœur » */
-.seance-image { margin: 0 auto; padding: 8px 16px 56px; max-width: 632px; }
+.seance-image { margin: 0 auto; padding: 8px 16px 56px; max-width: 760px; }   /* un peu plus grande : texte plus lisible */
 .seance-image a { display: block; }
 .seance-image img {
   display: block; width: 100%; height: auto;
