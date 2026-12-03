@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- RÉFÉRENCEMENT (SEO) de la page -->
+  <title>Soins énergétiques, massages et tarifs à Dax | Les Mains Magiques</title>
+  <meta name="description" content="Soin énergétique, massage, soin en couple et soins à distance à Dax (Landes) : déroulement d'une séance, pourquoi consulter et tous les tarifs. RDV au 07 74 63 23 71.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://lesmainsmagiquesdax.com/soins.html">
+  <meta name="theme-color" content="#9b87c9">
+
+  <!-- Aperçu lors d'un partage sur Facebook, WhatsApp, Messenger… -->
+  <meta property="og:site_name" content="Les Mains Magiques Dax">
+  <meta property="og:title" content="Soins énergétiques, massages et tarifs à Dax | Les Mains Magiques">
+  <meta property="og:description" content="Soin énergétique, massage, soin en couple et soins à distance à Dax (Landes) : déroulement d'une séance, pourquoi consulter et tous les tarifs. RDV au 07 74 63 23 71.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lesmainsmagiquesdax.com/soins.html">
+  <meta property="og:image" content="https://lesmainsmagiquesdax.com/images/soin-energetique.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Soins &amp; tarifs",
+    "url": "https://lesmainsmagiquesdax.com/soins.html",
+    "inLanguage": "fr-FR",
+    "isPartOf": { "@id": "https://lesmainsmagiquesdax.com/#site" },
+    "about": { "@id": "https://lesmainsmagiquesdax.com/#entreprise" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Barre dorée de progression de lecture (en haut de l'écran) -->
+  <div class="progression" id="progression" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       SYMBOLE YIN-YANG (réutilisé plusieurs fois avec <use>)
+       ========================================================= -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="yinyang" viewBox="-52 -52 104 104">
+      <circle r="50" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M0 -50 A50 50 0 0 1 0 50 A25 25 0 0 1 0 0 A25 25 0 0 0 0 -50Z" fill="currentColor"/>
+      <circle cy="-25" r="7" fill="currentColor"/>
+      <circle cy="25" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    </symbol>
+  </svg>
+
+  <!-- =========================================================
+       EN-TÊTE / MENU (le même sur toutes les pages)
+       ========================================================= -->
+  <header class="entete" id="entete">
+    <a href="index.html" class="entete__marque" aria-label="Les Mains Magiques Dax – retour à l'accueil">
+      <img class="logo logo--petit" src="images/logo.svg" alt="" width="38" height="42">
+      <span>Les Mains Magiques</span>
+    </a>
+
+    <button class="menu-bouton" id="menu-bouton" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="soins.html" class="actif" aria-current="page">Soins &amp; tarifs</a>
+      <a href="emotions.html">Émotions &amp; âme</a>
+      <a href="initiations.html">Initiations</a>
+      <a href="astrologie.html" class="menu__nouveau">✦ Astrologie</a>
+      <a href="conseils.html">Conseils</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="le-cabinet.html">Cabinet &amp; contact</a>
+      <a href="tel:+33774632371" class="bouton bouton--petit">Appeler</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- En-tête de la page (fées, papillons et oiseaux) -->
+    <section class="page-entete">
+      <p class="page-entete__fil"><a href="index.html">Accueil</a> · Soins &amp; tarifs</p>
+      <h1>Soins &amp; tarifs</h1>
+      <p class="page-entete__intro">Un soin pour le corps, un soin pour l'âme.</p>
+      <span class="page-entete__deco page-entete__deco--fee" aria-hidden="true"><img src="images/fee-verte.webp" alt=""></span>
+      <span class="page-entete__deco page-entete__deco--papillon" aria-hidden="true"><img src="images/papillon-2.webp" alt=""></span>
+      <span class="page-entete__deco page-entete__deco--oiseau" aria-hidden="true"><img src="images/rouge-gorge.svg" alt=""></span>
+    </section>
+
+    <!-- =========================================================
+         5. MES SOINS
+         ✏️ TARIFS : modifier la durée et le prix dans chaque carte.
+         Pour ajouter un soin, copier un bloc <article> entier.
+         ========================================================= -->
+    <section class="section section--soins" id="soins">
+      <div class="conteneur">
+        <h2 class="apparition">Mes soins à Dax</h2>
+
+        <div class="cartes">
+          <!-- SOIN 1 -->
+          <article class="carte apparition" data-anim="haut">
+            <div class="carte__image"><img src="images/soin-energetique.jpg" alt="Soin énergétique : les mains d'un magnétiseur posées sur une personne allongée" loading="lazy">
+              <!-- Énergie animée dans les mains (--x / --y = position de la main sur la photo) -->
+              <div class="carte__energie" aria-hidden="true">
+                <span class="energie-main energie-main--carte" style="--x:40%;--y:58%"></span>
+                <span class="energie-main energie-main--carte" style="--x:76%;--y:73%;--e:-1.5s"></span>
+                <span class="etincelle-main" style="--x:38%;--y:60%;--e:0s;--dx:-12px"></span>
+                <span class="etincelle-main" style="--x:44%;--y:62%;--e:-.8s;--dx:10px"></span>
+                <span class="etincelle-main" style="--x:41%;--y:55%;--e:-1.6s;--dx:4px"></span>
+                <span class="etincelle-main" style="--x:74%;--y:75%;--e:-.4s;--dx:-8px"></span>
+                <span class="etincelle-main" style="--x:79%;--y:71%;--e:-1.2s;--dx:12px"></span>
+                <span class="etincelle-main" style="--x:76%;--y:78%;--e:-2s;--dx:2px"></span>
+              </div>
+            </div>
+            <div class="carte__corps">
+              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
+              <h3>Soin énergétique</h3>
+              <p class="carte__infos">
+                <span class="carte__duree">environ 1&nbsp;h</span>
+                <span class="carte__prix">50&nbsp;€</span>
+              </p>
+              <p>Une séance globale d'harmonisation de l'énergie. Chaque soin est comme une œuvre
+                 d'art&nbsp;: il est unique, car pendant la séance je peux recevoir une gestuelle ou une
+                 vision en accord avec chaque personne.</p>
+            </div>
+          </article>
+
+          <!-- SOIN 2 -->
+          <article class="carte apparition" data-anim="haut" style="--delai:.2s">
+            <div class="carte__image"><img src="images/massage.jpg" alt="Massage énergétique : les mains d'un praticien massant un dos nu, une serviette sur le bas du corps" loading="lazy">
+              <!-- Énergie animée dans les mains (--x / --y = position de la main sur la photo) -->
+              <div class="carte__energie" aria-hidden="true">
+                <span class="energie-main energie-main--carte" style="--x:68%;--y:29%"></span>
+                <span class="energie-main energie-main--carte" style="--x:34%;--y:66%;--e:-1.5s"></span>
+                <span class="etincelle-main" style="--x:66%;--y:31%;--e:0s;--dx:-10px"></span>
+                <span class="etincelle-main" style="--x:71%;--y:28%;--e:-.9s;--dx:12px"></span>
+                <span class="etincelle-main" style="--x:68%;--y:34%;--e:-1.7s;--dx:3px"></span>
+                <span class="etincelle-main" style="--x:32%;--y:68%;--e:-.5s;--dx:-9px"></span>
+                <span class="etincelle-main" style="--x:37%;--y:64%;--e:-1.3s;--dx:11px"></span>
+                <span class="etincelle-main" style="--x:34%;--y:71%;--e:-2.1s;--dx:2px"></span>
+              </div>
+            </div>
+            <div class="carte__corps">
+              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
+              <h3>Massage énergétique</h3>
+              <p class="carte__infos">
+                <span class="carte__duree">environ 1&nbsp;h</span>
+                <span class="carte__prix">65&nbsp;€</span>
+              </p>
+              <p>Un massage drainant et profond, réalisé en douceur, qui vous enveloppe dans
+                 un cocon de nuages. Aux huiles essentielles de lavande, de CBD et de camphre,
+                 il est associé au travail énergétique.</p>
+            </div>
+          </article>
+
+          <!-- SOIN 3 : à distance (mis en avant) -->
+          <article class="carte carte--distance apparition" data-anim="haut" style="--delai:.4s">
+            <div class="carte__image"><img src="images/soin-a-distance.jpg" alt="Soin à distance : un moine en toge orange médite, entouré de bougies et d'esprits lumineux" loading="lazy">
+              <span class="carte__badge">🌍 Partout dans le monde</span>
+            </div>
+            <div class="carte__corps">
+              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
+              <h3>Soins à distance</h3>
+              <p>Deux soins par visioconférence, où que vous soyez&nbsp;:</p>
+              <!-- ✏️ TARIFS des soins à distance (à modifier ici, dans la rubrique plus bas, la FAQ et les données en haut de la page) -->
+              <ul class="carte__options">
+                <li><span>Soin des douleurs <small>30&nbsp;min</small></span> <strong class="carte__prix">30&nbsp;€</strong></li>
+                <li><span>Soin en voyage chamanique <small>voyage au centre de la Terre et dans la galaxie · conte illustré inclus</small></span> <strong class="carte__prix">100&nbsp;€</strong></li>
+              </ul>
+              <p class="carte__lien"><a href="#soin-a-distance">En savoir plus →</a></p>
+            </div>
+          </article>
+
+          <!-- SOIN 4 : formule couple (carte large, sous les trois autres) -->
+          <article class="carte carte--couple apparition" id="soin-couple" data-anim="haut" style="--delai:.2s">
+            <div class="carte__image">
+              <img src="images/formule-couple.jpg" width="800" height="1421" loading="lazy"
+                   alt="En haut, un couple chacun sur son téléphone, sans se parler ; en bas, le même couple main dans la main face au coucher de soleil">
+              <span class="carte__badge">💞 Pour deux</span>
+            </div>
+            <div class="carte__corps">
+              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
+              <h3>Formule couple</h3>
+              <p>Deux formules pour vous deux&nbsp;:</p>
+              <!-- ✏️ TARIFS formule couple (à modifier ici, dans la FAQ et dans les données en haut de la page) -->
+              <ul class="carte__options">
+                <li><span>Soin simple en couple <small>1&nbsp;h&nbsp;30 · pour 2 personnes</small></span> <strong class="carte__prix">90&nbsp;€</strong></li>
+                <li><span>Soin + harmonisation <small>du couple et du foyer · 2&nbsp;h · pour 2 personnes</small></span> <strong class="carte__prix">140&nbsp;€</strong></li>
+              </ul>
+              <p>Un soin énergétique pour vous deux, qui est en même temps une <strong>harmonisation du
+                 couple</strong>. J'ai souvent été, dans ma vie, le médiateur de nombreux couples.</p>
+              <p>Nos couples ne vivent plus dans les mêmes conditions qu'avant&nbsp;: les journées sont pleines,
+                 la charge du quotidien pèse, et les écrans s'invitent jusque dans le canapé. Peu à peu, on peut
+                 devenir <strong>presque des étrangers sous le même toit</strong>. Une méta-analyse publiée en 2025
+                 dans la revue <a href="https://doi.org/10.3389/fpsyg.2025.1561159" target="_blank" rel="noopener"><em>Frontiers in Psychology</em></a>,
+                 qui rassemble 52 études et près de 20&nbsp;000 personnes, le montre&nbsp;: l'habitude de se plonger dans
+                 son téléphone en présence de l'autre va de pair avec moins de satisfaction et d'intimité dans le
+                 couple, et davantage de conflits et de jalousie.</p>
+              <p>Pendant la séance, je prends le rôle de <strong>médiateur</strong>. À travers des <strong>jeux de rôle</strong>,
+                 chacun peut se mettre à la place de l'autre, entendre ce qui n'arrivait plus à se dire, et regarder
+                 autrement ce qui blesse. Associés au <strong>travail énergétique</strong>, ces échanges me permettent de
+                 cibler les points de friction pour les <strong>transmuter en points positifs</strong>&nbsp;: un reproche
+                 peut devenir une demande, et une blessure, une meilleure compréhension de l'autre.</p>
+              <p>Il y a aussi une <strong>dimension spirituelle</strong>. Vivre sous le même toit et dormir côte à côte,
+                 c'est mélanger nos auras&nbsp;: les murs transpirent nos énergies, et c'est parfois lourd à porter.
+                 Il arrive que nos énergies se repoussent, alors même que l'amour est toujours là. Le soin les
+                 harmonise, pour que cet amour puisse de nouveau circuler.</p>
+              <p>L'homme et la femme ne viennent pas de la même planète&nbsp;: nous n'avons pas les mêmes codes.
+                 Mais l'essentiel reste le dialogue, sincère, sans masque, en osant sortir de sa zone de confort.
+                 Travailler en binôme harmonise vos deux énergies.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Don libre pour les personnes sans moyens -->
+        <p class="don-libre apparition">Pour les personnes qui n'en ont pas les moyens,
+           je reste ouvert au <strong>don libre</strong>.</p>
+
+        <!-- Lien vers la rubrique « Le soin à distance » -->
+        <p class="avertissement apparition">Les soins énergétiques ne remplacent en aucun cas un avis,
+           un diagnostic ou un traitement médical.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MES TARIFS : tous les prix au même endroit
+         ✏️ Si un prix change : le modifier ici ET dans la carte du soin, la FAQ
+            et les données en haut de la page
+         ========================================================= -->
+    <section class="section section--tarifs" id="tarifs">
+      <div class="conteneur">
+        <!-- ✏️ Phrase de Michael, entre le don libre et les prix -->
+        <p class="citation tarifs__citation apparition">«&nbsp;Sois l'encre et la plume de ton cœur&nbsp;: dessine sur ton parchemin
+           la meilleure version de toi-même.&nbsp;»</p>
+        <h2 class="apparition">Mes tarifs</h2>
+        <div class="tarifs apparition" data-anim="haut">
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Au cabinet, à Dax</h3>
+            <ul class="tarifs__liste">
+              <li><a href="#soins">Soin énergétique</a> <small>environ 1&nbsp;h</small><span class="tarifs__prix">50&nbsp;€</span></li>
+              <li><a href="#soins">Massage énergétique</a> <small>environ 1&nbsp;h</small><span class="tarifs__prix">65&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Formule couple</h3>
+            <ul class="tarifs__liste">
+              <li><a href="#soins">Soin simple en couple</a> <small>1&nbsp;h&nbsp;30 · pour 2 personnes</small><span class="tarifs__prix">90&nbsp;€</span></li>
+              <li><a href="#soins">Soin + harmonisation du couple et du foyer</a> <small>2&nbsp;h · pour 2 personnes</small><span class="tarifs__prix">140&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">À distance, par visioconférence</h3>
+            <ul class="tarifs__liste">
+              <li><a href="#soin-a-distance">Soin à distance pour les douleurs</a> <small>30&nbsp;min</small><span class="tarifs__prix">30&nbsp;€</span></li>
+              <li><a href="#soin-a-distance">Soin en voyage chamanique</a> <small>support inclus&nbsp;: le conte illustré du voyage</small><span class="tarifs__prix">100&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Accompagnement émotionnel</h3>
+            <ul class="tarifs__liste">
+              <li><a href="emotions.html#accompagnement-emotionnel">Coaching sur mesure</a> <small>chez moi autour d'un café, à domicile, à distance ou à l'extérieur</small><span class="tarifs__prix">40&nbsp;€<small>/heure</small></span></li>
+            </ul>
+          </div>
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Initiations pour débutants</h3>
+            <ul class="tarifs__liste">
+              <li><a href="initiations.html#votre-energie">Initiation à l'activation de l'énergie</a> <small>cours unique 1&nbsp;h&nbsp;30</small><span class="tarifs__prix">100&nbsp;€</span></li>
+              <li><a href="initiations.html#votre-energie">Initiation à la magie blanche</a> <small>cours unique 1&nbsp;h&nbsp;30 · au cabinet ou en visioconférence · support de cours inclus</small><span class="tarifs__prix">150&nbsp;€</span></li>
+            </ul>
+          </div>
+
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Astrologie</h3>
+            <ul class="tarifs__liste">
+              <li><a href="astrologie.html">Thème prévisionnel de l'année, avec interprétation</a> <small>à distance, sur rendez-vous · séance d'1&nbsp;h&nbsp;30</small><span class="tarifs__prix">185&nbsp;€</span></li>
+            </ul>
+          </div>
+          <div class="tarifs__groupe">
+            <h3 class="tarifs__titre">Pour les personnes qui n'en ont pas les moyens</h3>
+            <ul class="tarifs__liste">
+              <li class="tarifs__ligne-don"><span>✦ Tous mes soins et accompagnements</span> <small>je reste ouvert au don libre</small><span class="tarifs__prix">Don libre</span></li>
+            </ul>
+          </div>
+          <p class="tarifs__rdv"><a href="tel:+33774632371" class="bouton">📞 Prendre rendez-vous&nbsp;: <span class="sans-coupure">07&nbsp;74&nbsp;63&nbsp;23&nbsp;71</span></a></p>
+        </div>
+      </div>
+    </section>
+    <!-- Image « Comment se déroule une séance ? » (cliquer dessus l'ouvre en grand) -->
+    <figure class="seance-image apparition" data-anim="zoom" id="deroulement-seance">
+      <a href="images/deroulement-seance.jpg?v=3" target="_blank" rel="noopener">
+        <picture>
+          <!-- Téléphone : version allongée, avec le texte écrit plus gros -->
+          <source media="(max-width: 600px)" type="image/webp" srcset="images/deroulement-seance-mobile.webp?v=2" width="1024" height="3216">
+        <img src="images/deroulement-seance.jpg?v=3" width="1024" height="1536" loading="lazy"
+             alt="Comment se déroule une séance ? Tout commence par un échange sincère, d'âme à âme. Vous pouvez parler librement de ce qui vous amène, sans jugement. Au fil des années, j'ai accueilli de nombreuses histoires de vie, toujours uniques. Je les considère comme un trésor confié, et tout ce qui est dit reste confidentiel. Un choc émotionnel, une épreuve de la vie, un brouillard mental… peuvent créer des blocages dans les roues énergétiques que sont vos chakras. Mon travail consiste à les dénouer, avec douceur. Le soin se déroule le plus souvent habillé, dans une pièce chauffée l'hiver, et il se fait sur tout le corps. Le contact se fait avec votre accord : parfois à distance du corps, parfois en posant la main, en exerçant une légère pression ou en effleurant, selon ce qui est juste pour vous. Avec mes mains, j'aspire en douceur l'énergie négative. Au rythme de mon souffle, je la fais sortir par mes mains et ma respiration, je la chasse, un peu comme dans La Ligne verte, puis je tapote le sol du pied pour qu'elle retourne à la terre. Pendant une partie du soin, j'ai les yeux fermés : je suis en canal. Sur une musique espagnole, c'est comme une danse de mon corps avec les esprits qui m'entourent. Je suis à la fois concentré et en lâcher-prise, tout un paradoxe, qui me permet de ressentir les zones à travailler. Vous restez libre, à tout moment, de poser une question ou de signaler une gêne. Le soin se termine par un massage shiatsu, par pressions énergétiques : votre dos est comme votre armure, et il a besoin d'être touché par des points de pression pour dénouer les nœuds en profondeur. Chaque rencontre est unique, et j'adapte l'accompagnement à vos ressentis et à vos limites. Le cœur de ma démarche reste l'écoute, la discrétion et le respect de votre liberté, dans une démarche de bien-être qui ne remplace aucun avis, diagnostic ou traitement médical.">
+        </picture>
+      </a>
+      <figcaption class="seance-image__aide">Cliquez sur l'image pour l'agrandir</figcaption>
+    </figure>
+
+    <!-- =========================================================
+         POURQUOI VIENT-ON ME VOIR ? (juste sous « Comment se déroule une séance ? »)
+         Formulations prudentes : « accompagnement », pas de promesse de résultat chiffrée
+         ✏️ Les noms en gras sont les motifs de consultation
+         ========================================================= -->
+    <section class="section section--soins-pratiques" id="soins-pratiques">
+      <div class="conteneur">
+        <div class="encadre encadre--papillons soins-pratiques apparition" data-anim="zoom">
+          <h3>Pourquoi vient-on me voir&nbsp;?</h3>
+          <p class="encadre__intro">Voici les accompagnements que j'ai l'habitude de pratiquer, et pour lesquels on vient le plus souvent me voir&nbsp;:</p>
+          <ul class="encadre__soins">
+            <li>L'accompagnement des <strong>douleurs musculaires</strong>, des <strong>douleurs lombaires</strong>, de la
+                <strong>sciatique</strong>, des <strong>douleurs inexpliquées</strong> et des <strong>douleurs chroniques</strong>. Beaucoup de bénéficiaires ressentent un réel apaisement, parfois dès
+                la première séance.</li>
+            <li>L'accompagnement du <strong>stress</strong> et de l'<strong>anxiété</strong>, et pour retrouver un
+                <strong>meilleur sommeil</strong>.</li>
+            <li>L'accompagnement des <strong>migraines</strong>, des <strong>rages de dents</strong>, des <strong>tendinites</strong>,
+                de l'<strong>arthrite</strong>, de l'<strong>arthrose</strong> et des <strong>règles douloureuses</strong>.</li>
+            <li><strong>Coupeur de feu</strong>&nbsp;: l'accompagnement des brûlures, du <strong>zona</strong>, et des effets
+                de la <strong>radiothérapie</strong>.</li>
+            <li>L'accompagnement des <strong>kystes</strong>, et <strong>avant et après une opération</strong>&nbsp;:
+                pour préparer l'énergie du corps, puis favoriser une <strong>cicatrisation plus rapide</strong>.</li>
+            <li>La <strong>récupération des sportifs</strong>. Étant moi-même de grand gabarit, j'ai la force nécessaire
+                pour travailler en profondeur, y compris avec les <strong>sportifs de grand gabarit</strong>.</li>
+          </ul>
+          <p class="encadre__beneficiaires"><strong>Je n'appelle pas les personnes que je reçois mes clients, mais les bénéficiaires de mes soins.</strong></p>
+          <p class="encadre__rappel">Ces soins sont complémentaires&nbsp;: ils ne remplacent pas un avis, un diagnostic ou un traitement médical.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ter LE SOIN À DISTANCE (visioconférence)
+         Illustration : moine en prière, bougies, esprits et spirale (visuel de Michael Manzano)
+         ✏️ TARIF : modifier la durée et le prix ci-dessous (et dans les données en haut de la page)
+         ========================================================= -->
+    <section class="section section--distance" id="soin-a-distance">
+      <div class="conteneur duo duo--inverse">
+        <figure class="duo__image duo__image--moine apparition" data-anim="droite">
+          <img src="images/soin-a-distance.jpg" width="941" height="1335" loading="lazy"
+               alt="Un moine en toge orange, un cœur lumineux sur le front, médite les mains jointes, entouré de bougies et d'esprits lumineux, une spirale d'énergie s'élevant de sa tête">
+        </figure>
+        <div class="duo__texte">
+          <h2 class="apparition">Les soins à distance</h2>
+          <p class="distance__infos apparition">
+            <span class="distance__mode">🌍 Par visioconférence</span>
+          </p>
+          <p class="citation apparition" style="--delai:.08s">« L'univers vit en nous. »</p>
+          <p class="apparition" style="--delai:.15s">Où que vous soyez, je peux aussi vous accompagner à distance, par visioconférence.
+             J'ai déjà une belle expérience de ces soins&nbsp;: j'ai soulagé des personnes jusqu'à l'île de
+             la Réunion, en Afrique, au Québec et en Amérique du Sud.</p>
+
+          <div class="distance__soin apparition" style="--delai:.22s">
+            <h3>Le soin à distance pour les douleurs <span><strong class="carte__prix">30&nbsp;€</strong> · 30&nbsp;min</span></h3>
+            <p>Le soin demande une petite préparation&nbsp;: je vous guide pas à pas dans les gestes que vous
+               allez vous-même poser sur votre corps. Il s'appuie sur le pouvoir d'auto-guérison qui est en vous
+               et, associé à mon énergie, il vous apporte un profond mieux-être.</p>
+          </div>
+
+          <div class="distance__soin apparition" style="--delai:.3s">
+            <h3>Le soin en voyage chamanique <span><strong class="carte__prix">100&nbsp;€</strong></span></h3>
+            <!-- Image : l'arbre de vie (dragon, aigle, cerf, fées, grotte de lumière) -->
+            <figure class="distance__image">
+              <img src="images/arbre-de-vie.jpg" width="1024" height="1536" loading="lazy"
+                   alt="Un arbre de vie aux racines dorées, au-dessus d'une grotte de lumière, entouré d'un dragon vert, d'un aigle, d'un cerf blanc, de fées, de papillons bleus et de cascades, sous un ciel de galaxies">
+            </figure>
+            <p>Une forme d'<strong>auto-soin guidé</strong>, avec une visualisation de voyage chamanique&nbsp;: au
+               centre de la Terre et dans la galaxie, avec de vrais ressentis corporels. C'est une
+               <strong>reconnexion à votre divinité</strong>, et la compréhension que nous sommes tous interconnectés.</p>
+            <p class="distance__support">📜 Un <strong>support vous est remis</strong>&nbsp;: le <strong>conte du voyage</strong>,
+               une histoire illustrée d'images.</p>
+          </div>
+          <p class="apparition" style="--delai:.45s">Renseignements et rendez-vous&nbsp;:<br>
+             <a href="tel:+33774632371" class="lien-tel">07&nbsp;74&nbsp;63&nbsp;23&nbsp;71</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prendre rendez-vous (bas de chaque page) -->
+    <section class="rdv-bande">
+      <div class="rdv-bande__cadre apparition">
+        <h2>Prendre rendez-vous</h2>
+        <p>Au cabinet, au 3 rue des Peupliers à Dax, ou à distance par visioconférence.</p>
+        <a href="tel:+33774632371" class="bouton bouton--brillant">📞 07 74 63 23 71</a>
+        <p class="rdv-bande__liens"><a href="le-cabinet.html">Cabinet &amp; contact →</a> · <a href="temoignages.html">Témoignages →</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       7. PIED DE PAGE
+       ========================================================= -->
+  <footer class="pied">
+    <svg class="pied__symbole" aria-hidden="true"><use href="#yinyang"/></svg>
+    <p class="pied__nom">Les Mains Magiques Dax</p>
+    <p class="pied__signature">Michael Manzano</p>
+    <p>Magnétiseur &amp; thérapie énergétique holistique · Dax (Landes) · <a href="tel:+33774632371">07 74 63 23 71</a></p>
+    <p class="pied__avertissement">Les soins énergétiques ne remplacent en aucun cas un avis,
+       un diagnostic ou un traitement médical.</p>
+    <p class="pied__liens">
+      <a href="conseils.html">Mes conseils</a> · <a href="mentions-legales.html">Mentions légales</a> · © <span id="annee">2026</span> Les Mains Magiques Dax
+    </p>
+  </footer>
+
+  <!-- Bouton "retour en haut" -->
+  <a href="#" class="haut" id="haut" aria-label="Revenir en haut de la page">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

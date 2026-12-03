@@ -320,7 +320,7 @@ figure { margin: 0; }
 }
 .menu.ouvert { transform: none; opacity: 1; visibility: visible; }
 /* petits téléphones : le menu défile au lieu d'être coupé */
-@media (max-width: 1819px) { .menu { max-height: calc(100vh - var(--hauteur-entete)); overflow-y: auto; } }
+@media (max-width: 1399px) { .menu { max-height: calc(100vh - var(--hauteur-entete)); overflow-y: auto; } }
 .menu a:not(.bouton) {
   position: relative;
   padding: 10px 16px;
@@ -1514,8 +1514,8 @@ figure { margin: 0; }
 }
 
 /* Menu complet seulement sur les grands écrans (sinon menu « burger »)
-   1820px : largeur minimale pour que les 13 liens tiennent à côté du nom */
-@media (min-width: 1820px) {
+   1400px : largeur minimale pour que les 8 liens tiennent à côté du nom */
+@media (min-width: 1400px) {
   .entete { padding: 0 32px; }
   .menu-bouton { display: none; }
   .menu {
@@ -2158,3 +2158,190 @@ figure { margin: 0; }
 .page-simple { padding: calc(var(--hauteur-entete) + 48px) 0 72px; }
 .page-simple h2 { text-align: left; font-size: 1.7rem; margin-top: 1.5em; }
 .page-simple h2::after { margin-left: 0; }
+
+/* =====================================================================
+   SITE EN PLUSIEURS PAGES (décembre 2026)
+   Accueil + une page par thème, menu de 8 liens
+   ===================================================================== */
+
+/* Lien « Astrologie » du menu, en doré */
+.menu a.menu__nouveau:not(.actif) { color: #9c7631; font-weight: 700; }
+
+/* Deuxième phrase d'accroche de l'accueil */
+.accueil__accroche { margin-bottom: .35em; }
+.accueil__accroche2 {
+  font-family: var(--police-titre); font-style: italic;
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
+  color: #9c7631; margin: 0 0 1.1em;
+}
+
+/* ---------- En-tête des pages par thème ---------- */
+.page-entete {
+  position: relative; overflow: hidden;
+  padding: calc(var(--hauteur-entete) + 46px) 20px 46px;
+  text-align: center;
+  background:
+    radial-gradient(2px 2px at 14% 30%, #c9b4f5, transparent),
+    radial-gradient(1.6px 1.6px at 84% 22%, #e6c26a, transparent),
+    radial-gradient(1.8px 1.8px at 70% 78%, #c9b4f5, transparent),
+    radial-gradient(1.6px 1.6px at 28% 80%, #e6c26a, transparent),
+    radial-gradient(circle 320px at 0% 0%, rgba(190, 168, 240, .45), transparent),
+    radial-gradient(circle 320px at 100% 100%, rgba(190, 168, 240, .4), transparent),
+    linear-gradient(180deg, #f6f0ff 0%, #efe6ff 100%);
+  border-bottom: 1px solid #e2d6f6;
+}
+.page-entete__fil { margin: 0 0 .6em; font-size: .85rem; letter-spacing: .06em; color: var(--texte-doux); }
+.page-entete__fil a { color: var(--lavande-fonce); }
+.page-entete h1 {
+  margin: 0; font-family: var(--police-titre); font-weight: 500;
+  font-size: clamp(2.3rem, 7vw, 3.6rem); line-height: 1.1; color: var(--lavande-fonce);
+}
+.page-entete__intro { margin: .5em auto 0; max-width: 34em; font-family: var(--police-titre); font-style: italic; font-size: 1.3rem; color: var(--texte); }
+.page-entete__deco { position: absolute; pointer-events: none; display: block; }
+.page-entete__deco img { display: block; width: 100%; height: auto; }
+.page-entete__deco--fee { left: 4%; bottom: 10px; width: 130px; }
+.page-entete__deco--papillon { right: 6%; top: calc(var(--hauteur-entete) + 18px); width: 64px; }
+.page-entete__deco--oiseau { right: 12%; bottom: 6px; width: 100px; }
+.page-entete__deco--oiseau img { filter: drop-shadow(0 3px 5px rgba(107, 90, 158, .4)); }
+@media (max-width: 699px) {
+  .page-entete__deco--fee { left: -18px; width: 104px; }
+  .page-entete__deco--papillon { right: 2%; width: 46px; }
+  .page-entete__deco--oiseau { right: 4%; width: 74px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-entete__deco--fee { animation: fee-vole 8s ease-in-out infinite; }
+  .page-entete__deco--fee img { animation: fee-scintille 2.6s ease-in-out infinite; }
+  .page-entete__deco--papillon { animation: papillon-voltige 6s ease-in-out infinite; }
+  .page-entete__deco--papillon img { animation: battement 3.2s ease-in-out infinite; }
+}
+
+/* ---------- Bande « Prendre rendez-vous » en bas des pages ---------- */
+.rdv-bande { padding: 56px 20px 64px; background: linear-gradient(180deg, var(--creme) 0%, #f1e9ff 100%); }
+.rdv-bande__cadre {
+  max-width: 760px; margin: 0 auto; padding: 34px 26px 30px; text-align: center;
+  border-radius: 26px;
+  background: linear-gradient(180deg, #ffffff, #f7f2ff);
+  border: 1px solid #d6c6f3;
+  box-shadow: 0 18px 40px rgba(107, 90, 158, .18), inset 0 0 0 6px rgba(255,255,255,.9), inset 0 0 0 7px rgba(190,168,240,.7);
+}
+.rdv-bande h2 { margin: 0 0 .3em; }
+.rdv-bande p { margin: 0 0 1.1em; color: var(--texte-doux); }
+.rdv-bande__liens { margin: 1.1em 0 0 !important; font-size: .95rem; }
+.rdv-bande__liens a { color: var(--lavande-fonce); }
+
+/* ---------- Mes univers (accueil) : une tuile par thème ---------- */
+.section--univers2 {
+  background:
+    radial-gradient(2px 2px at 12% 8%, #c9b4f5, transparent),
+    radial-gradient(1.6px 1.6px at 88% 6%, #e6c26a, transparent),
+    radial-gradient(1.8px 1.8px at 6% 60%, #c9b4f5, transparent),
+    radial-gradient(1.6px 1.6px at 94% 72%, #e6c26a, transparent),
+    radial-gradient(circle 420px at 0% 0%, rgba(190, 168, 240, .35), transparent),
+    radial-gradient(circle 420px at 100% 100%, rgba(190, 168, 240, .35), transparent),
+    linear-gradient(180deg, #faf7ff 0%, #f1e9ff 100%);
+}
+.section .univers2__intro { text-align: center; font-family: var(--police-titre); font-style: italic; font-size: 1.35rem; color: var(--lavande-fonce); margin: -.4em 0 2.2em; }
+.tuiles { display: grid; gap: 52px 28px; grid-template-columns: 1fr; max-width: 1040px; margin: 0 auto; padding-top: 20px; }
+@media (min-width: 700px) { .tuiles { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1020px) { .tuiles { grid-template-columns: repeat(3, 1fr); } }
+
+/* Le cadre lavande : double filet, halo doux, coins arrondis */
+.tuile {
+  position: relative;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 14px 14px 22px;
+  border-radius: 26px;
+  text-decoration: none; color: var(--texte);
+  background:
+    radial-gradient(circle 90px at 0% 100%, rgba(176, 150, 236, .28), transparent),
+    radial-gradient(circle 90px at 100% 0%, rgba(176, 150, 236, .22), transparent),
+    linear-gradient(180deg, #ffffff 0%, #f8f3ff 60%, #efe6ff 100%);
+  border: 1px solid #d6c6f3;
+  box-shadow: 0 18px 40px rgba(107, 90, 158, .20), inset 0 0 0 6px rgba(255, 255, 255, .9), inset 0 0 0 7px rgba(190, 168, 240, .75);
+  transition: transform .4s var(--douceur), box-shadow .4s var(--douceur);
+}
+.tuile:hover, .tuile:focus-visible { transform: translateY(-6px); box-shadow: 0 26px 54px rgba(107, 90, 158, .30), inset 0 0 0 6px rgba(255,255,255,.9), inset 0 0 0 7px rgba(190,168,240,.9); }
+.tuile__cadre {
+  display: block; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(201, 164, 92, .55), 0 8px 20px rgba(107, 90, 158, .18);
+}
+.tuile__cadre img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--douceur); }
+.tuile:hover .tuile__cadre img { transform: scale(1.05); }
+.tuile__titre { margin-top: 14px; font-family: var(--police-titre); font-weight: 600; font-size: 1.65rem; color: var(--lavande-fonce); text-align: center; }
+.tuile__texte { margin-top: 4px; font-size: .95rem; line-height: 1.55; color: var(--texte-doux); text-align: center; max-width: 30ch; }
+.tuile__lien { margin-top: 12px; font-weight: 700; color: #9c7631; }
+.tuile__badge {
+  position: absolute; top: 24px; left: 24px; z-index: 2;
+  background: linear-gradient(135deg, #e6c26a, #c9a45c); color: #fff;
+  font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 999px; box-shadow: 0 4px 12px rgba(156, 118, 49, .35);
+}
+.tuile--nouveau { border-color: #e6c26a; }
+
+/* Décor des tuiles : fées vertes, papillons bleus, rouges-gorges et colombes */
+.tuile__deco { position: absolute; z-index: 3; pointer-events: none; display: block; }
+.tuile__deco img { display: block; width: 100%; height: auto; }
+.tuile__deco--fee-bas-g, .tuile__deco--fee-bas-d { width: 150px; bottom: 18px; }
+.tuile__deco--fee-bas-g { left: -58px; }
+.tuile__deco--fee-bas-d { right: -58px; }
+.tuile__deco--fee-bas-g img, .tuile__deco--fee-bas-d img { filter: drop-shadow(0 0 6px rgba(255, 236, 170, .9)) drop-shadow(0 0 2px rgba(120, 170, 90, .6)); }
+.tuile__deco--papillon-haut-d { right: -18px; top: -20px; width: 58px; }
+.tuile__deco--papillon-haut-g { left: -18px; top: -20px; width: 58px; }
+.tuile__deco--papillon-bas-g  { left: -16px; bottom: 58px; width: 54px; }
+.tuile__deco--rouge-gorge-haut-d, .tuile__deco--rouge-gorge-haut-g { width: 68px; top: -46px; }
+.tuile__deco--rouge-gorge-haut-d { right: 26px; transform: scaleX(-1); }
+.tuile__deco--rouge-gorge-haut-g { left: 26px; }
+.tuile__deco--rouge-gorge-haut-d img, .tuile__deco--rouge-gorge-haut-g img { filter: drop-shadow(0 3px 4px rgba(60, 40, 30, .25)); }
+.tuile__deco--colombe-haut-g, .tuile__deco--colombe-haut-d { width: 104px; top: -60px; }
+.tuile__deco--colombe-haut-g { left: 18px; }
+.tuile__deco--colombe-haut-d { right: 18px; transform: scaleX(-1); }
+.tuile__deco--colombe-haut-g img, .tuile__deco--colombe-haut-d img { filter: drop-shadow(0 3px 5px rgba(107, 90, 158, .45)) drop-shadow(0 0 1px rgba(107, 90, 158, .5)); }
+@media (max-width: 699px) {
+  .tuile__deco--fee-bas-g, .tuile__deco--fee-bas-d { width: 124px; bottom: 14px; }
+  .tuile__deco--fee-bas-g { left: -26px; } .tuile__deco--fee-bas-d { right: -26px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tuile__deco--fee-bas-g, .tuile__deco--fee-bas-d { animation: fee-vole 8s ease-in-out infinite; }
+  .tuile__deco--fee-bas-g img, .tuile__deco--fee-bas-d img { animation: fee-scintille 2.6s ease-in-out infinite; }
+  .tuile__deco[class*="papillon"] { animation: papillon-voltige 6s ease-in-out infinite; }
+  .tuile__deco[class*="papillon"] img { animation: battement 3.2s ease-in-out infinite; }
+  .tuile__deco[class*="rouge-gorge"] img { transform-origin: 50% 100%; animation: sautille 5s ease-in-out infinite; }
+  .tuile__deco[class*="colombe"] img { transform-origin: 70% 100%; animation: roucoule 6s ease-in-out infinite; }
+}
+@keyframes sautille {
+  0%, 70%, 100% { transform: translateY(0); }
+  76% { transform: translateY(-7px); }
+  82% { transform: translateY(0); }
+  88% { transform: translateY(-4px); }
+  94% { transform: translateY(0); }
+}
+@keyframes roucoule {
+  0%, 55%, 100% { transform: translateY(0) rotate(0deg); }
+  62% { transform: translateY(-2px) rotate(-3deg); }
+  70% { transform: translateY(0) rotate(0deg); }
+  77% { transform: translateY(-2px) rotate(-3deg); }
+  84% { transform: translateY(0) rotate(0deg); }
+}
+
+/* ---------- Témoignages de l'accueil (3) ---------- */
+.section--temoignages2 { background: linear-gradient(180deg, #f1e9ff 0%, var(--creme) 100%); }
+.temoignages2 { display: grid; gap: 22px; grid-template-columns: 1fr; max-width: 1040px; margin: 0 auto; }
+@media (min-width: 900px) { .temoignages2 { grid-template-columns: repeat(3, 1fr); } }
+.temoignage2 {
+  margin: 0; padding: 22px 22px 18px; border-radius: 22px;
+  background: linear-gradient(180deg, #ffffff, #f7f2ff);
+  border: 1px solid #d6c6f3;
+  box-shadow: 0 14px 32px rgba(107, 90, 158, .16), inset 0 0 0 5px rgba(255,255,255,.9), inset 0 0 0 6px rgba(190,168,240,.6);
+}
+.temoignage2 blockquote { margin: 8px 0 12px; }
+.section .temoignage2 blockquote p { margin: 0; font-family: var(--police-titre); font-style: italic; font-size: 1.15rem; line-height: 1.55; text-align: left; }
+.temoignage2 figcaption { font-size: .9rem; color: var(--texte-doux); }
+.section .temoignages2__plus { text-align: center; margin: 2em 0 0; }
+
+/* ---------- Page Astrologie ---------- */
+.section--astrologie { background: linear-gradient(180deg, var(--creme) 0%, #f6f0ff 100%); }
+.section--astrologie .duo__texte h3 { margin: 1.2em 0 .5em; font-size: 1.45rem; text-align: left; }
+.etapes-astro { margin: 0 0 1.4em; padding-left: 1.3em; }
+.etapes-astro li { margin: 0 0 .55em; line-height: 1.6; }
+.section .astro__rappel { font-size: .88rem; font-style: italic; color: var(--texte-doux); }
+@media (max-width: 899px) { .section--astrologie .duo__texte h3 { text-align: center; } }

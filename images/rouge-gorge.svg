@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 172" width="200" height="172">
+  <!-- Rouge-gorge posé (décor des cadres) — dessiné pour Les Mains Magiques -->
+  <defs>
+    <radialGradient id="rg-dos" cx=".55" cy=".25" r=".85">
+      <stop offset="0" stop-color="#a48a5f"/><stop offset=".6" stop-color="#7f6a47"/><stop offset="1" stop-color="#5d4c33"/>
+    </radialGradient>
+    <radialGradient id="rg-gorge" cx=".62" cy=".38" r=".75">
+      <stop offset="0" stop-color="#ffa45a"/><stop offset=".55" stop-color="#f07a35"/><stop offset="1" stop-color="#cf4f1e"/>
+    </radialGradient>
+    <radialGradient id="rg-ventre" cx=".5" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#e6dccd"/>
+    </radialGradient>
+    <linearGradient id="rg-aile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a7350"/><stop offset="1" stop-color="#5a4930"/>
+    </linearGradient>
+  </defs>
+
+  <!-- pattes fines -->
+  <g stroke="#a3836c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M104 136 L101 158 M101 158 L92 162 M101 158 L104 166 M101 158 L110 162"/>
+    <path d="M120 136 L123 158 M123 158 L114 162 M123 158 L126 166 M123 158 L132 162"/>
+  </g>
+
+  <!-- queue -->
+  <path d="M60 104 L18 124 Q10 130 19 133 L66 118 Z" fill="#5c4a31"/>
+  <path d="M58 108 L22 126 M62 113 L24 130" stroke="#7b6544" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+
+  <!-- corps et tête -->
+  <path d="M50 106 C48 80 72 58 102 56 C110 42 124 32 142 32 C161 32 174 45 174 61 C174 71 170 79 166 85
+           C168 112 152 140 114 144 C84 147 54 132 50 106 Z" fill="url(#rg-dos)"/>
+
+  <!-- ventre blanc -->
+  <path d="M78 130 C92 142 122 146 142 132 C138 120 124 114 110 116 C96 118 86 122 78 130 Z" fill="url(#rg-ventre)"/>
+
+  <!-- liseré gris-bleu autour de la gorge -->
+  <path d="M146 37 C139 46 138 58 127 68 C116 79 112 96 117 112" stroke="#a9aebb" stroke-width="4.5" fill="none" stroke-linecap="round" opacity=".6"/>
+
+  <!-- face et poitrine orangées -->
+  <path d="M150 38 C164 37 175 49 174 62 C174 72 169 80 166 86 C167 108 154 126 132 132
+           C118 122 114 102 120 88 C126 74 138 68 141 58 C143 49 145 42 150 38 Z" fill="url(#rg-gorge)"/>
+  <!-- plumes de la poitrine (légère texture) -->
+  <g stroke="#d8602a" stroke-width="1.2" fill="none" stroke-linecap="round" opacity=".32">
+    <path d="M140 96 q4 3 8 0 M150 104 q4 3 8 0 M136 110 q4 3 8 0 M146 118 q4 3 8 0 M156 90 q4 3 8 0 M130 100 q3 2 6 0"/>
+  </g>
+
+  <!-- aile repliée -->
+  <path d="M64 98 C74 76 106 70 126 84 C122 106 98 120 68 114 C58 112 54 106 64 98 Z" fill="url(#rg-aile)"/>
+  <g stroke="#a58c64" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M74 104 C86 98 100 96 112 98"/>
+    <path d="M70 110 C84 106 98 105 108 106"/>
+  </g>
+  <g fill="#9a825c" opacity=".9">
+    <path d="M86 86 q6 -4 12 0 q-6 4 -12 0 Z"/>
+    <path d="M100 82 q6 -4 12 0 q-6 4 -12 0 Z"/>
+    <path d="M94 92 q6 -4 12 0 q-6 4 -12 0 Z"/>
+  </g>
+  <!-- reflet doux sur le dos et la tête -->
+  <path d="M84 64 C100 56 120 44 136 38" stroke="#c2a97c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".45"/>
+
+  <!-- œil -->
+  <circle cx="152" cy="56" r="7" fill="#f6c49a" opacity=".55"/>
+  <circle cx="152" cy="56" r="5.6" fill="#140e0a"/>
+  <circle cx="154.2" cy="53.8" r="2" fill="#ffffff"/>
+  <circle cx="150.4" cy="58" r=".9" fill="#ffffff" opacity=".6"/>
+
+  <!-- bec fin -->
+  <path d="M171 58 C177 58 184 60 190 62 C184 64 177 66 171 66 Z" fill="#3a2e25"/>
+  <path d="M172 62 L188 62" stroke="#5a4a3e" stroke-width=".9"/>
+</svg>

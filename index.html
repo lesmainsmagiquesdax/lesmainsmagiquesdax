@@ -40,6 +40,18 @@
   <link rel="stylesheet" href="css/style.css">
   <!-- Active les animations (sans JavaScript, tout reste simplement visible) -->
   <script>document.documentElement.classList.add('js');</script>
+  <!-- Anciens liens de la page unique (ex. lesmainsmagiquesdax.com/#tarifs) : on les envoie vers la bonne page -->
+  <script>
+    (function () {
+      var pages = { soins: 'soins.html', tarifs: 'soins.html', 'deroulement-seance': 'soins.html', 'soins-pratiques': 'soins.html',
+        'soin-couple': 'soins.html', 'soin-a-distance': 'soins.html', 'soin-de-l-ame': 'emotions.html', 'emotionnel-corps': 'emotions.html',
+        holistique: 'emotions.html', 'accompagnement-emotionnel': 'emotions.html', 'votre-energie': 'initiations.html',
+        temoignages: 'temoignages.html', 'temoignage-form': 'temoignages.html', conseils: 'conseils.html',
+        faq: 'le-cabinet.html', cabinet: 'le-cabinet.html' };
+      var ancre = location.hash.slice(1);
+      if (pages[ancre]) location.replace(pages[ancre] + '#' + ancre);
+    })();
+  </script>
 
   <!-- Données structurées pour Google (fiche "entreprise locale", tarifs, FAQ).
        ✏️ Si vous changez un tarif ou une réponse de la FAQ plus bas dans la
@@ -86,7 +98,7 @@
           { "@type": "City", "name": "Dax" },
           { "@type": "AdministrativeArea", "name": "Landes" }
         ],
-        "knowsAbout": ["Magnétisme", "Soin énergétique", "Massage énergétique", "Thérapie holistique"],
+        "knowsAbout": ["Magnétisme", "Soin énergétique", "Massage énergétique", "Thérapie holistique", "Accompagnement émotionnel", "Astrologie"],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Mes soins",
@@ -182,56 +194,20 @@
                 "name": "Accompagnement émotionnel (coaching sur mesure)",
                 "description": "Accompagnement émotionnel pour traverser l'épreuve et devenir résilient : écoute active et bienveillante, présence réelle et soutien émotionnel, chez moi autour d'un café, à domicile, à distance ou à l'extérieur. Peut s'accompagner d'un tirage de cartes, d'un soin énergétique, d'un suivi régulier par téléphone ou de sorties à l'extérieur. 40 € de l'heure."
               }
+            },
+            {
+              "@type": "Offer",
+              "price": "185",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Thème prévisionnel astrologique de l'année, avec interprétation",
+                "description": "Thème prévisionnel de l'année réalisé avec le logiciel d'astrologie Azimut, interprété et accompagné de mon énergie intuitive. À distance, sur rendez-vous, après un délai de préparation ; séance d'1 h 30.",
+                "areaServed": "Monde entier"
+              }
             }
           ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://lesmainsmagiquesdax.com/#faq",
-        "inLanguage": "fr-FR",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Que se passe-t-il pendant un soin énergétique ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Le soin énergétique est une séance globale d'harmonisation de l'énergie, d'environ une heure. Chaque soin est unique : pendant la séance, je peux recevoir une gestuelle ou une vision en accord avec chaque personne. C'est aussi un soin de l'âme, qui aide à libérer des blocages émotionnels et à se reconnecter à soi-même." }
-          },
-          {
-            "@type": "Question",
-            "name": "Pour quelles raisons consulter un magnétiseur à Dax ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Pour le soulagement des douleurs, quelle que soit leur nature, et des tensions installées dans le corps, mais aussi pour accompagner les blessures émotionnelles. Ces blessures se retrouvent souvent dans le corps : le soin s'adresse aux deux." }
-          },
-          {
-            "@type": "Question",
-            "name": "Quand ressent-on les effets d'une séance ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Les résultats sont souvent rapides. Le travail énergétique continue ensuite d'agir plusieurs jours après le soin." }
-          },
-          {
-            "@type": "Question",
-            "name": "Quelle différence entre le soin énergétique et le massage énergétique ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Le soin énergétique est une séance d'harmonisation de l'énergie. Le massage énergétique est un massage drainant et profond, réalisé en douceur aux huiles essentielles de lavande, de CBD et de camphre, et associé au travail énergétique." }
-          },
-          {
-            "@type": "Question",
-            "name": "Combien coûte une séance ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Le soin énergétique coûte 50 € et le massage énergétique 65 €, pour une séance d'environ une heure. À distance, par visioconférence, le soin pour les douleurs coûte 30 € pour 30 minutes, et le soin en voyage chamanique 100 €. Les initiations pour débutants sont chacune un cours unique d'1 h 30 : 100 € pour l'activation de l'énergie et 150 € pour la magie blanche. Pour les couples, le soin simple coûte 90 € pour les deux (1 h 30), et la formule soin + harmonisation du couple et du foyer 140 € pour les deux (2 h). L'accompagnement émotionnel, un coaching sur mesure, coûte 40 € de l'heure. Pour les personnes qui n'en ont pas les moyens, je reste ouvert au don libre." }
-          },
-          {
-            "@type": "Question",
-            "name": "Proposez-vous des soins à distance ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Oui, par visioconférence, où que vous soyez : j'ai déjà soulagé des personnes jusqu'à l'île de la Réunion, en Afrique, au Québec et en Amérique du Sud. Je propose deux soins à distance : le soin pour les douleurs, où je vous guide pas à pas dans les gestes à poser sur vous, et le soin en voyage chamanique, un auto-soin guidé avec une visualisation au centre de la Terre et dans la galaxie, de reconnexion à votre divinité." }
-          },
-          {
-            "@type": "Question",
-            "name": "Comment prendre rendez-vous ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Par téléphone, au 07 74 63 23 71. Le cabinet se trouve au 3 rue des Peupliers, 40100 Dax." }
-          },
-          {
-            "@type": "Question",
-            "name": "Le soin remplace-t-il un traitement médical ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Non. Les soins énergétiques ne remplacent en aucun cas un avis, un diagnostic ou un traitement médical, et n'impliquent l'arrêt d'aucun traitement en cours. En cas de problème de santé, consultez un médecin." }
-          }
-        ]
       }
     ]
   }
@@ -255,7 +231,7 @@
   </svg>
 
   <!-- =========================================================
-       EN-TÊTE / MENU
+       EN-TÊTE / MENU (le même sur toutes les pages)
        ========================================================= -->
   <header class="entete" id="entete">
     <a href="#accueil" class="entete__marque" aria-label="Les Mains Magiques Dax – retour à l'accueil">
@@ -268,19 +244,14 @@
     </button>
 
     <nav class="menu" id="menu" aria-label="Navigation principale">
-      <a href="#qui-suis-je">Qui suis-je</a>
-      <a href="#soins">Mes soins</a>
-      <a href="#tarifs">Tarifs</a>
-      <a href="#deroulement-seance" class="menu__lien-long"><span class="menu__long">Comment se déroule une séance&nbsp;?</span><span class="menu__court">La séance</span></a>
-      <a href="#soins-pratiques" class="menu__lien-long"><span class="menu__long">Pourquoi vient-on me voir&nbsp;?</span><span class="menu__court">Pourquoi me voir&nbsp;?</span></a>
-      <a href="#emotionnel-corps" class="menu__lien-long"><span class="menu__long">Quand l'émotionnel se ressent dans le corps</span><span class="menu__court">L'émotionnel</span></a>
-      <a href="#holistique">Holistique ?</a>
-      <a href="#accompagnement-emotionnel">Soutien émotionnel</a>
-      <a href="#votre-energie">Initiations</a>
-      <a href="#conseils">Conseils</a>
-      <a href="#temoignages">Témoignages</a>
-      <a href="le-cabinet.html" class="menu__lien-long"><span class="menu__long">📷 Photos du cabinet et du jardin</span><span class="menu__court">Photos</span></a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="actif" aria-current="page">Accueil</a>
+      <a href="soins.html">Soins &amp; tarifs</a>
+      <a href="emotions.html">Émotions &amp; âme</a>
+      <a href="initiations.html">Initiations</a>
+      <a href="astrologie.html" class="menu__nouveau">✦ Astrologie</a>
+      <a href="conseils.html">Conseils</a>
+      <a href="temoignages.html">Témoignages</a>
+      <a href="le-cabinet.html">Cabinet &amp; contact</a>
       <a href="tel:+33774632371" class="bouton bouton--petit">Appeler</a>
     </nav>
   </header>
@@ -339,6 +310,7 @@
         <p class="signature entree" style="--d:1.35s">Michael Manzano</p>
         <p class="accueil__sous-titre entree" style="--d:1.5s">Thérapie énergétique holistique · Soin énergétique &amp; magnétisme à Dax</p>
         <p class="accueil__accroche entree" style="--d:1.7s">« Un soin pour le corps, un soin pour l'âme »</p>
+        <p class="accueil__accroche2 entree" style="--d:1.85s">Le chemin vers soi-même est le plus beau voyage.</p>
 
         <ul class="points-forts">
           <li class="entree" style="--d:1.9s">Soulagement des douleurs – résultats souvent rapides</li>
@@ -350,8 +322,8 @@
 
         <!-- Mise en avant du dernier article -->
         <p class="nouvel-article entree" style="--d:2.5s">
-          <a href="consoler-quelqu-un.html"><span class="nouvel-article__etiquette">✨ Nouvel article</span>
-            Évitez de dire ces choses-là à quelqu'un pour le consoler →</a>
+          <a href="rencontre-des-ames.html"><span class="nouvel-article__etiquette">✨ Nouvel article</span>
+            La rencontre des âmes →</a>
         </p>
       </div>
 
@@ -385,943 +357,101 @@
       </div>
     </section>
 
-    <!-- Phrase « Le plus beau voyage, c'est le voyage intérieur… » sous la main (entre deux sections) -->
-    <div class="phrase-voyage apparition" data-anim="zoom">
-      <!-- Image animée : la main et la spirale de votre visuel, avec des effets d'énergie animés par-dessus -->
-      <div class="main-energie" role="img" aria-label="Animation : une main ouverte d'où s'élève une spirale d'énergie dorée et violette">
-        <img src="images/main-spirale.jpg" width="941" height="385" alt="" loading="lazy">
-        <svg class="main-energie__effets" viewBox="0 0 941 385" aria-hidden="true">
-          <defs>
-            <radialGradient id="mse-halo"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".55"/><stop offset=".45" stop-color="#c89bff" stop-opacity=".18"/><stop offset="1" stop-color="#8a5cff" stop-opacity="0"/></radialGradient>
-            <radialGradient id="mse-paume"><stop offset="0" stop-color="#fff3c4" stop-opacity=".8"/><stop offset=".5" stop-color="#e6c26a" stop-opacity=".3"/><stop offset="1" stop-color="#e6c26a" stop-opacity="0"/></radialGradient>
-            <linearGradient id="mse-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e2ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient>
-            <filter id="mse-lueur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-          </defs>
-          <circle class="me-halo" cx="500" cy="150" r="190" fill="url(#mse-halo)"/>
-          <ellipse class="me-paume" cx="470" cy="245" rx="120" ry="38" fill="url(#mse-paume)"/>
-          <g fill="none" stroke="#f3d58c" stroke-width="2"><circle class="me-onde" cx="500" cy="150" r="110" style="--o:0"/><circle class="me-onde" cx="500" cy="150" r="110" style="--o:1"/></g>
-          <g class="me-bras-groupe" fill="none" stroke-linecap="round">
-            <path class="me-bras" d="M512 150 L513.3 151 L514.5 152.3 L515.6 153.8 L516.6 155.4 L517.4 157.2 L518 159.1 L518.3 161.2 L518.5 163.4 L518.4 165.7 L518.1 168.1 L517.5 170.5 L516.6 172.9 L515.5 175.3 L514.1 177.6 L512.4 179.9 L510.4 182.1 L508.2 184.1 L505.7 186 L503 187.7 L500 189.2 L496.8 190.4 L493.4 191.4 L489.9 192 L486.2 192.4 L482.4 192.5 L478.5 192.2 L474.6 191.5 L470.6 190.5 L466.6 189.1 L462.7 187.3 L458.9 185.1 L455.1 182.6 L451.5 179.7 L448.2 176.4 L445 172.8 L442.1 168.8 L439.5 164.5 L437.2 160 L435.2 155.1 L433.7 150 L432.5 144.7 L431.8 139.2 L431.5 133.6 L431.7 127.8 L432.4 122 L433.6 116.2 L435.3 110.4 L437.5 104.6 L440.3 99 L443.5 93.5 L447.2 88.2 L451.4 83.1 L456.1 78.4 L461.3 74 L466.8 69.9 L472.8 66.2 L479.1 63 L485.8 60.3 L492.8 58.1 L500 56.5 L507.4 55.4 L515.1 55 L522.8 55.1 L530.6 55.9 L538.4 57.3 L546.1 59.4 L553.8 62.2 L561.3 65.6 L568.7 69.6 L575.7 74.3 L582.5 79.6 L588.8 85.5 L594.8 91.9 L600.3 98.9 L605.2 106.4 L609.6 114.4 L613.4 122.8 L616.5 131.5 L618.9 140.6 L620.7 150 L621.6 159.6 L621.9 169.3 L621.3 179.1 L619.9 189 L617.8 198.8 L614.8 208.5 L611 218 L606.4 227.3 L601.1 236.3 L594.9 244.9 L588.1 253.1 L580.5 260.8 L572.3 267.9 L563.4 274.5 L554 280.3 L544 285.4 L533.6 289.8 L522.7 293.3 L511.5 296 L500 297.8 L488.3 298.7 L476.4 298.7 L464.5 297.7 L452.6 295.8 L440.8 292.9 L429.2 289 L417.8 284.2 L406.7 278.4 L396.1 271.7 L385.9 264.1 L376.2 255.7 L367.2 246.5 L358.9 236.5 L351.3 225.7 L344.6 214.4 L338.7 202.4 L333.8 189.9 L329.8 177 L326.9 163.6 L325 150" pathLength="100" stroke="url(#mse-violet)"/><path class="me-bras" d="M494 160.4 L492.4 161 L490.7 161.4 L488.9 161.7 L487 161.7 L485.1 161.4 L483.1 161 L481.1 160.3 L479.1 159.3 L477.2 158.1 L475.3 156.6 L473.5 154.9 L471.9 153 L470.4 150.8 L469 148.4 L467.9 145.8 L467 143 L466.4 140 L466 136.9 L465.9 133.7 L466.1 130.4 L466.6 127 L467.5 123.6 L468.6 120.2 L470.2 116.9 L472 113.5 L474.2 110.3 L476.8 107.2 L479.6 104.3 L482.8 101.6 L486.3 99 L490.1 96.8 L494.2 94.8 L498.5 93.2 L503 91.9 L507.8 91 L512.7 90.4 L517.7 90.3 L522.8 90.6 L528 91.4 L533.2 92.6 L538.3 94.2 L543.5 96.3 L548.5 98.9 L553.3 102 L558 105.5 L562.5 109.4 L566.7 113.8 L570.5 118.6 L574.1 123.8 L577.2 129.3 L579.9 135.2 L582.2 141.4 L584 147.8 L585.2 154.5 L586 161.3 L586.1 168.3 L585.7 175.4 L584.8 182.5 L583.2 189.7 L581 196.8 L578.2 203.7 L574.8 210.6 L570.8 217.2 L566.2 223.5 L561.1 229.6 L555.4 235.3 L549.2 240.5 L542.4 245.3 L535.3 249.7 L527.7 253.4 L519.8 256.6 L511.5 259.2 L502.9 261.1 L494.1 262.4 L485.1 262.9 L476 262.7 L466.9 261.8 L457.7 260.1 L448.6 257.7 L439.7 254.5 L430.9 250.6 L422.4 245.9 L414.1 240.5 L406.3 234.4 L398.9 227.6 L392 220.2 L385.6 212.1 L379.8 203.5 L374.7 194.4 L370.3 184.7 L366.7 174.7 L363.8 164.3 L361.7 153.6 L360.5 142.7 L360.2 131.6 L360.7 120.4 L362.2 109.2 L364.5 98 L367.8 86.9 L372 76.1 L377 65.5 L383 55.3 L389.8 45.4 L397.4 36.1 L405.9 27.3 L415 19.2 L424.9 11.7 L435.5 5 L446.6 -0.9 L458.2 -5.9 L470.3 -10 L482.8 -13.2 L495.7 -15.4 L508.7 -16.6 L522 -16.8 L535.3 -15.9 L548.5 -13.9 L561.7 -10.8 L574.8 -6.7 L587.5 -1.6" pathLength="100" stroke="url(#mse-violet)"/><path class="me-bras" d="M494 139.6 L494.2 137.9 L494.7 136.3 L495.4 134.6 L496.4 132.9 L497.5 131.4 L498.9 129.9 L500.6 128.5 L502.4 127.3 L504.4 126.2 L506.6 125.3 L509 124.6 L511.5 124.1 L514.2 123.9 L516.9 124 L519.7 124.3 L522.6 124.9 L525.5 125.8 L528.3 127.1 L531.2 128.6 L533.9 130.4 L536.6 132.6 L539.1 135 L541.5 137.7 L543.6 140.7 L545.6 144 L547.3 147.5 L548.7 151.3 L549.8 155.2 L550.5 159.4 L551 163.7 L551 168.1 L550.7 172.6 L549.9 177.1 L548.8 181.7 L547.2 186.2 L545.3 190.8 L542.9 195.2 L540 199.4 L536.8 203.5 L533.2 207.4 L529.1 211.1 L524.7 214.5 L520 217.5 L514.9 220.2 L509.5 222.5 L503.9 224.4 L498 225.8 L491.9 226.8 L485.7 227.2 L479.3 227.2 L472.9 226.6 L466.4 225.5 L459.9 223.8 L453.5 221.6 L447.2 218.8 L441.1 215.4 L435.1 211.6 L429.4 207.1 L424.1 202.2 L419 196.8 L414.4 190.8 L410.2 184.5 L406.4 177.7 L403.2 170.6 L400.6 163.1 L398.5 155.3 L397 147.3 L396.2 139.1 L396 130.7 L396.6 122.3 L397.8 113.8 L399.7 105.3 L402.3 97 L405.6 88.7 L409.7 80.7 L414.4 72.9 L419.7 65.4 L425.8 58.3 L432.4 51.7 L439.7 45.5 L447.5 39.9 L455.8 34.8 L464.6 30.4 L473.8 26.7 L483.4 23.6 L493.3 21.4 L503.4 19.9 L513.7 19.2 L524.2 19.3 L534.7 20.3 L545.3 22.2 L555.7 24.9 L566 28.4 L576.1 32.9 L585.9 38.1 L595.3 44.2 L604.3 51 L612.8 58.7 L620.7 67 L628 76.1 L634.7 85.8 L640.6 96 L645.7 106.9 L649.9 118.1 L653.3 129.8 L655.8 141.8 L657.3 154.1 L657.8 166.6 L657.4 179.2 L655.9 191.8 L653.4 204.3 L649.9 216.8 L645.4 229 L639.9 240.9 L633.4 252.4 L626 263.5 L617.7 274 L608.4 283.9 L598.4 293.1 L587.5 301.6" pathLength="100" stroke="url(#mse-violet)"/>
-            <g stroke="#fffbea" filter="url(#mse-lueur)"><path class="me-impulsion" d="M512 150 L513.3 151 L514.5 152.3 L515.6 153.8 L516.6 155.4 L517.4 157.2 L518 159.1 L518.3 161.2 L518.5 163.4 L518.4 165.7 L518.1 168.1 L517.5 170.5 L516.6 172.9 L515.5 175.3 L514.1 177.6 L512.4 179.9 L510.4 182.1 L508.2 184.1 L505.7 186 L503 187.7 L500 189.2 L496.8 190.4 L493.4 191.4 L489.9 192 L486.2 192.4 L482.4 192.5 L478.5 192.2 L474.6 191.5 L470.6 190.5 L466.6 189.1 L462.7 187.3 L458.9 185.1 L455.1 182.6 L451.5 179.7 L448.2 176.4 L445 172.8 L442.1 168.8 L439.5 164.5 L437.2 160 L435.2 155.1 L433.7 150 L432.5 144.7 L431.8 139.2 L431.5 133.6 L431.7 127.8 L432.4 122 L433.6 116.2 L435.3 110.4 L437.5 104.6 L440.3 99 L443.5 93.5 L447.2 88.2 L451.4 83.1 L456.1 78.4 L461.3 74 L466.8 69.9 L472.8 66.2 L479.1 63 L485.8 60.3 L492.8 58.1 L500 56.5 L507.4 55.4 L515.1 55 L522.8 55.1 L530.6 55.9 L538.4 57.3 L546.1 59.4 L553.8 62.2 L561.3 65.6 L568.7 69.6 L575.7 74.3 L582.5 79.6 L588.8 85.5 L594.8 91.9 L600.3 98.9 L605.2 106.4 L609.6 114.4 L613.4 122.8 L616.5 131.5 L618.9 140.6 L620.7 150 L621.6 159.6 L621.9 169.3 L621.3 179.1 L619.9 189 L617.8 198.8 L614.8 208.5 L611 218 L606.4 227.3 L601.1 236.3 L594.9 244.9 L588.1 253.1 L580.5 260.8 L572.3 267.9 L563.4 274.5 L554 280.3 L544 285.4 L533.6 289.8 L522.7 293.3 L511.5 296 L500 297.8 L488.3 298.7 L476.4 298.7 L464.5 297.7 L452.6 295.8 L440.8 292.9 L429.2 289 L417.8 284.2 L406.7 278.4 L396.1 271.7 L385.9 264.1 L376.2 255.7 L367.2 246.5 L358.9 236.5 L351.3 225.7 L344.6 214.4 L338.7 202.4 L333.8 189.9 L329.8 177 L326.9 163.6 L325 150" pathLength="100" style="--p:0"/><path class="me-impulsion" d="M494 160.4 L492.4 161 L490.7 161.4 L488.9 161.7 L487 161.7 L485.1 161.4 L483.1 161 L481.1 160.3 L479.1 159.3 L477.2 158.1 L475.3 156.6 L473.5 154.9 L471.9 153 L470.4 150.8 L469 148.4 L467.9 145.8 L467 143 L466.4 140 L466 136.9 L465.9 133.7 L466.1 130.4 L466.6 127 L467.5 123.6 L468.6 120.2 L470.2 116.9 L472 113.5 L474.2 110.3 L476.8 107.2 L479.6 104.3 L482.8 101.6 L486.3 99 L490.1 96.8 L494.2 94.8 L498.5 93.2 L503 91.9 L507.8 91 L512.7 90.4 L517.7 90.3 L522.8 90.6 L528 91.4 L533.2 92.6 L538.3 94.2 L543.5 96.3 L548.5 98.9 L553.3 102 L558 105.5 L562.5 109.4 L566.7 113.8 L570.5 118.6 L574.1 123.8 L577.2 129.3 L579.9 135.2 L582.2 141.4 L584 147.8 L585.2 154.5 L586 161.3 L586.1 168.3 L585.7 175.4 L584.8 182.5 L583.2 189.7 L581 196.8 L578.2 203.7 L574.8 210.6 L570.8 217.2 L566.2 223.5 L561.1 229.6 L555.4 235.3 L549.2 240.5 L542.4 245.3 L535.3 249.7 L527.7 253.4 L519.8 256.6 L511.5 259.2 L502.9 261.1 L494.1 262.4 L485.1 262.9 L476 262.7 L466.9 261.8 L457.7 260.1 L448.6 257.7 L439.7 254.5 L430.9 250.6 L422.4 245.9 L414.1 240.5 L406.3 234.4 L398.9 227.6 L392 220.2 L385.6 212.1 L379.8 203.5 L374.7 194.4 L370.3 184.7 L366.7 174.7 L363.8 164.3 L361.7 153.6 L360.5 142.7 L360.2 131.6 L360.7 120.4 L362.2 109.2 L364.5 98 L367.8 86.9 L372 76.1 L377 65.5 L383 55.3 L389.8 45.4 L397.4 36.1 L405.9 27.3 L415 19.2 L424.9 11.7 L435.5 5 L446.6 -0.9 L458.2 -5.9 L470.3 -10 L482.8 -13.2 L495.7 -15.4 L508.7 -16.6 L522 -16.8 L535.3 -15.9 L548.5 -13.9 L561.7 -10.8 L574.8 -6.7 L587.5 -1.6" pathLength="100" style="--p:1"/><path class="me-impulsion" d="M494 139.6 L494.2 137.9 L494.7 136.3 L495.4 134.6 L496.4 132.9 L497.5 131.4 L498.9 129.9 L500.6 128.5 L502.4 127.3 L504.4 126.2 L506.6 125.3 L509 124.6 L511.5 124.1 L514.2 123.9 L516.9 124 L519.7 124.3 L522.6 124.9 L525.5 125.8 L528.3 127.1 L531.2 128.6 L533.9 130.4 L536.6 132.6 L539.1 135 L541.5 137.7 L543.6 140.7 L545.6 144 L547.3 147.5 L548.7 151.3 L549.8 155.2 L550.5 159.4 L551 163.7 L551 168.1 L550.7 172.6 L549.9 177.1 L548.8 181.7 L547.2 186.2 L545.3 190.8 L542.9 195.2 L540 199.4 L536.8 203.5 L533.2 207.4 L529.1 211.1 L524.7 214.5 L520 217.5 L514.9 220.2 L509.5 222.5 L503.9 224.4 L498 225.8 L491.9 226.8 L485.7 227.2 L479.3 227.2 L472.9 226.6 L466.4 225.5 L459.9 223.8 L453.5 221.6 L447.2 218.8 L441.1 215.4 L435.1 211.6 L429.4 207.1 L424.1 202.2 L419 196.8 L414.4 190.8 L410.2 184.5 L406.4 177.7 L403.2 170.6 L400.6 163.1 L398.5 155.3 L397 147.3 L396.2 139.1 L396 130.7 L396.6 122.3 L397.8 113.8 L399.7 105.3 L402.3 97 L405.6 88.7 L409.7 80.7 L414.4 72.9 L419.7 65.4 L425.8 58.3 L432.4 51.7 L439.7 45.5 L447.5 39.9 L455.8 34.8 L464.6 30.4 L473.8 26.7 L483.4 23.6 L493.3 21.4 L503.4 19.9 L513.7 19.2 L524.2 19.3 L534.7 20.3 L545.3 22.2 L555.7 24.9 L566 28.4 L576.1 32.9 L585.9 38.1 L595.3 44.2 L604.3 51 L612.8 58.7 L620.7 67 L628 76.1 L634.7 85.8 L640.6 96 L645.7 106.9 L649.9 118.1 L653.3 129.8 L655.8 141.8 L657.3 154.1 L657.8 166.6 L657.4 179.2 L655.9 191.8 L653.4 204.3 L649.9 216.8 L645.4 229 L639.9 240.9 L633.4 252.4 L626 263.5 L617.7 274 L608.4 283.9 L598.4 293.1 L587.5 301.6" pathLength="100" style="--p:2"/></g>
-          </g>
-          <g fill="#fff6d8" filter="url(#mse-lueur)"><g class="me-orbite" style="--d:5s"><circle cx="630" cy="150" r="4"/></g><g class="me-orbite me-orbite--inverse" style="--d:8s"><circle cx="500" cy="45" r="3.2"/></g><g class="me-orbite" style="--d:6.5s"><circle cx="415" cy="150" r="2.6"/></g></g>
-          <g class="me-flux" fill="#fff1c2" filter="url(#mse-lueur)"><circle cx="470" cy="240" r="4" style="--f:0"/><circle cx="455" cy="248" r="3" style="--f:1"/><circle cx="488" cy="244" r="3.4" style="--f:2"/><circle cx="465" cy="232" r="2.6" style="--f:3"/><circle cx="480" cy="252" r="2.8" style="--f:4"/></g>
-          <g fill="#fff4d6"><circle class="me-etoile" cx="60" cy="40" r="2.2" style="--d:0s"/><circle class="me-etoile" cx="150" cy="95" r="1.6" style="--d:0.7s"/><circle class="me-etoile" cx="250" cy="30" r="2" style="--d:1.4s"/><circle class="me-etoile" cx="330" cy="70" r="1.4" style="--d:2.2s"/><circle class="me-etoile" cx="690" cy="40" r="2" style="--d:0.3s"/><circle class="me-etoile" cx="780" cy="100" r="1.6" style="--d:1.1s"/><circle class="me-etoile" cx="860" cy="50" r="2.2" style="--d:1.9s"/><circle class="me-etoile" cx="905" cy="160" r="1.5" style="--d:0.5s"/><circle class="me-etoile" cx="40" cy="170" r="1.6" style="--d:2.6s"/><circle class="me-etoile" cx="620" cy="300" r="1.8" style="--d:1.6s"/><circle class="me-etoile" cx="820" cy="250" r="2" style="--d:0.9s"/><circle class="me-etoile" cx="120" cy="300" r="1.5" style="--d:2.3s"/><circle class="me-etoile" cx="380" cy="330" r="1.4" style="--d:1.2s"/><circle class="me-etoile" cx="720" cy="345" r="1.8" style="--d:2.8s"/><circle class="me-etoile" cx="560" cy="40" r="1.4" style="--d:2s"/></g>
-        </svg>
-      </div>
-      <p class="phrase-voyage__longue">Le plus beau voyage, c'est le voyage intérieur.<br>
-         Devenez votre boussole et l'encre de votre cœur, qui dessine sur votre parchemin
-         la meilleure version de vous-même.<br>
-         <span>Elle est entre vos mains.</span></p>
-    </div>
-
     <!-- =========================================================
-         5. MES SOINS
-         ✏️ TARIFS : modifier la durée et le prix dans chaque carte.
-         Pour ajouter un soin, copier un bloc <article> entier.
+         MES UNIVERS : une tuile par thème, qui mène à sa page
+         (cadres lavande, fées vertes, papillons bleus, rouges-gorges et colombes)
          ========================================================= -->
-    <section class="section section--soins" id="soins">
+    <section class="section section--univers2" id="univers">
       <div class="conteneur">
-        <h2 class="apparition">Mes soins à Dax</h2>
+        <h2 class="apparition">Mes univers</h2>
+        <p class="univers2__intro apparition">Choisissez le chemin qui vous appelle.</p>
 
-        <div class="cartes">
-          <!-- SOIN 1 -->
-          <article class="carte apparition" data-anim="haut">
-            <div class="carte__image"><img src="images/soin-energetique.jpg" alt="Soin énergétique : les mains d'un magnétiseur posées sur une personne allongée" loading="lazy">
-              <!-- Énergie animée dans les mains (--x / --y = position de la main sur la photo) -->
-              <div class="carte__energie" aria-hidden="true">
-                <span class="energie-main energie-main--carte" style="--x:40%;--y:58%"></span>
-                <span class="energie-main energie-main--carte" style="--x:76%;--y:73%;--e:-1.5s"></span>
-                <span class="etincelle-main" style="--x:38%;--y:60%;--e:0s;--dx:-12px"></span>
-                <span class="etincelle-main" style="--x:44%;--y:62%;--e:-.8s;--dx:10px"></span>
-                <span class="etincelle-main" style="--x:41%;--y:55%;--e:-1.6s;--dx:4px"></span>
-                <span class="etincelle-main" style="--x:74%;--y:75%;--e:-.4s;--dx:-8px"></span>
-                <span class="etincelle-main" style="--x:79%;--y:71%;--e:-1.2s;--dx:12px"></span>
-                <span class="etincelle-main" style="--x:76%;--y:78%;--e:-2s;--dx:2px"></span>
-              </div>
-            </div>
-            <div class="carte__corps">
-              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
-              <h3>Soin énergétique</h3>
-              <p class="carte__infos">
-                <span class="carte__duree">environ 1&nbsp;h</span>
-                <span class="carte__prix">50&nbsp;€</span>
-              </p>
-              <p>Une séance globale d'harmonisation de l'énergie. Chaque soin est comme une œuvre
-                 d'art&nbsp;: il est unique, car pendant la séance je peux recevoir une gestuelle ou une
-                 vision en accord avec chaque personne.</p>
-            </div>
-          </article>
+        <div class="tuiles">
+          <a class="tuile apparition" href="soins.html">
+            <span class="tuile__cadre"><img src="images/soin-energetique.jpg" width="1200" height="800" alt="" loading="lazy"></span>
+            <span class="tuile__titre">Soins &amp; tarifs</span>
+            <span class="tuile__texte">Soin énergétique, massage, soin en couple, soins à distance, et tous les tarifs.</span>
+            <span class="tuile__lien">Découvrir →</span>
+            <span class="tuile__deco tuile__deco--fee-bas-g"><img src="images/fee-verte.webp" alt=""></span>
+            <span class="tuile__deco tuile__deco--papillon-haut-d"><img src="images/papillon-2.webp" alt=""></span>
+          </a>
 
-          <!-- SOIN 2 -->
-          <article class="carte apparition" data-anim="haut" style="--delai:.2s">
-            <div class="carte__image"><img src="images/massage.jpg" alt="Massage énergétique : les mains d'un praticien massant un dos nu, une serviette sur le bas du corps" loading="lazy">
-              <!-- Énergie animée dans les mains (--x / --y = position de la main sur la photo) -->
-              <div class="carte__energie" aria-hidden="true">
-                <span class="energie-main energie-main--carte" style="--x:68%;--y:29%"></span>
-                <span class="energie-main energie-main--carte" style="--x:34%;--y:66%;--e:-1.5s"></span>
-                <span class="etincelle-main" style="--x:66%;--y:31%;--e:0s;--dx:-10px"></span>
-                <span class="etincelle-main" style="--x:71%;--y:28%;--e:-.9s;--dx:12px"></span>
-                <span class="etincelle-main" style="--x:68%;--y:34%;--e:-1.7s;--dx:3px"></span>
-                <span class="etincelle-main" style="--x:32%;--y:68%;--e:-.5s;--dx:-9px"></span>
-                <span class="etincelle-main" style="--x:37%;--y:64%;--e:-1.3s;--dx:11px"></span>
-                <span class="etincelle-main" style="--x:34%;--y:71%;--e:-2.1s;--dx:2px"></span>
-              </div>
-            </div>
-            <div class="carte__corps">
-              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
-              <h3>Massage énergétique</h3>
-              <p class="carte__infos">
-                <span class="carte__duree">environ 1&nbsp;h</span>
-                <span class="carte__prix">65&nbsp;€</span>
-              </p>
-              <p>Un massage drainant et profond, réalisé en douceur, qui vous enveloppe dans
-                 un cocon de nuages. Aux huiles essentielles de lavande, de CBD et de camphre,
-                 il est associé au travail énergétique.</p>
-            </div>
-          </article>
+          <a class="tuile apparition" href="emotions.html">
+            <span class="tuile__cadre"><img src="images/emotion-miroir.jpg" width="900" height="1125" alt="" loading="lazy" style="object-position:center 30%"></span>
+            <span class="tuile__titre">Émotions &amp; âme</span>
+            <span class="tuile__texte">Un soin de l'âme, quand l'émotionnel se ressent dans le corps, et l'accompagnement émotionnel.</span>
+            <span class="tuile__lien">Découvrir →</span>
+            <span class="tuile__deco tuile__deco--rouge-gorge-haut-d"><img src="images/rouge-gorge.svg" alt=""></span>
+            <span class="tuile__deco tuile__deco--papillon-bas-g"><img src="images/papillon-3.webp" alt=""></span>
+          </a>
 
-          <!-- SOIN 3 : à distance (mis en avant) -->
-          <article class="carte carte--distance apparition" data-anim="haut" style="--delai:.4s">
-            <div class="carte__image"><img src="images/soin-a-distance.jpg" alt="Soin à distance : un moine en toge orange médite, entouré de bougies et d'esprits lumineux" loading="lazy">
-              <span class="carte__badge">🌍 Partout dans le monde</span>
-            </div>
-            <div class="carte__corps">
-              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
-              <h3>Soins à distance</h3>
-              <p>Deux soins par visioconférence, où que vous soyez&nbsp;:</p>
-              <!-- ✏️ TARIFS des soins à distance (à modifier ici, dans la rubrique plus bas, la FAQ et les données en haut de la page) -->
-              <ul class="carte__options">
-                <li><span>Soin des douleurs <small>30&nbsp;min</small></span> <strong class="carte__prix">30&nbsp;€</strong></li>
-                <li><span>Soin en voyage chamanique <small>voyage au centre de la Terre et dans la galaxie · conte illustré inclus</small></span> <strong class="carte__prix">100&nbsp;€</strong></li>
-              </ul>
-              <p class="carte__lien"><a href="#soin-a-distance">En savoir plus →</a></p>
-            </div>
-          </article>
+          <a class="tuile apparition" href="initiations.html">
+            <span class="tuile__cadre"><img src="images/magie-blanche-chaudron.jpg" width="1254" height="1254" alt="" loading="lazy" style="object-position:center 45%"></span>
+            <span class="tuile__titre">Initiations</span>
+            <span class="tuile__texte">Activer votre propre énergie, et vous initier à la magie blanche.</span>
+            <span class="tuile__lien">Découvrir →</span>
+            <span class="tuile__deco tuile__deco--colombe-haut-g"><img src="images/colombe.svg" alt=""></span>
+            <span class="tuile__deco tuile__deco--fee-bas-d"><img src="images/fee-verte-miroir.webp" alt=""></span>
+          </a>
 
-          <!-- SOIN 4 : formule couple (carte large, sous les trois autres) -->
-          <article class="carte carte--couple apparition" id="soin-couple" data-anim="haut" style="--delai:.2s">
-            <div class="carte__image">
-              <img src="images/formule-couple.jpg" width="800" height="1421" loading="lazy"
-                   alt="En haut, un couple chacun sur son téléphone, sans se parler ; en bas, le même couple main dans la main face au coucher de soleil">
-              <span class="carte__badge">💞 Pour deux</span>
-            </div>
-            <div class="carte__corps">
-              <svg class="carte__icone" aria-hidden="true"><use href="#yinyang"/></svg>
-              <h3>Formule couple</h3>
-              <p>Deux formules pour vous deux&nbsp;:</p>
-              <!-- ✏️ TARIFS formule couple (à modifier ici, dans la FAQ et dans les données en haut de la page) -->
-              <ul class="carte__options">
-                <li><span>Soin simple en couple <small>1&nbsp;h&nbsp;30 · pour 2 personnes</small></span> <strong class="carte__prix">90&nbsp;€</strong></li>
-                <li><span>Soin + harmonisation <small>du couple et du foyer · 2&nbsp;h · pour 2 personnes</small></span> <strong class="carte__prix">140&nbsp;€</strong></li>
-              </ul>
-              <p>Un soin énergétique pour vous deux, qui est en même temps une <strong>harmonisation du
-                 couple</strong>. J'ai souvent été, dans ma vie, le médiateur de nombreux couples.</p>
-              <p>Nos couples ne vivent plus dans les mêmes conditions qu'avant&nbsp;: les journées sont pleines,
-                 la charge du quotidien pèse, et les écrans s'invitent jusque dans le canapé. Peu à peu, on peut
-                 devenir <strong>presque des étrangers sous le même toit</strong>. Une méta-analyse publiée en 2025
-                 dans la revue <a href="https://doi.org/10.3389/fpsyg.2025.1561159" target="_blank" rel="noopener"><em>Frontiers in Psychology</em></a>,
-                 qui rassemble 52 études et près de 20&nbsp;000 personnes, le montre&nbsp;: l'habitude de se plonger dans
-                 son téléphone en présence de l'autre va de pair avec moins de satisfaction et d'intimité dans le
-                 couple, et davantage de conflits et de jalousie.</p>
-              <p>Pendant la séance, je prends le rôle de <strong>médiateur</strong>. À travers des <strong>jeux de rôle</strong>,
-                 chacun peut se mettre à la place de l'autre, entendre ce qui n'arrivait plus à se dire, et regarder
-                 autrement ce qui blesse. Associés au <strong>travail énergétique</strong>, ces échanges me permettent de
-                 cibler les points de friction pour les <strong>transmuter en points positifs</strong>&nbsp;: un reproche
-                 peut devenir une demande, et une blessure, une meilleure compréhension de l'autre.</p>
-              <p>Il y a aussi une <strong>dimension spirituelle</strong>. Vivre sous le même toit et dormir côte à côte,
-                 c'est mélanger nos auras&nbsp;: les murs transpirent nos énergies, et c'est parfois lourd à porter.
-                 Il arrive que nos énergies se repoussent, alors même que l'amour est toujours là. Le soin les
-                 harmonise, pour que cet amour puisse de nouveau circuler.</p>
-              <p>L'homme et la femme ne viennent pas de la même planète&nbsp;: nous n'avons pas les mêmes codes.
-                 Mais l'essentiel reste le dialogue, sincère, sans masque, en osant sortir de sa zone de confort.
-                 Travailler en binôme harmonise vos deux énergies.</p>
-            </div>
-          </article>
+          <a class="tuile tuile--nouveau apparition" href="astrologie.html">
+            <span class="tuile__cadre"><img src="images/meditation-cosmique.jpg" width="941" height="1672" alt="" loading="lazy" style="object-position:center 48%"></span>
+            <span class="tuile__badge">Nouveau</span>
+            <span class="tuile__titre">Astrologie</span>
+            <span class="tuile__texte">Votre thème prévisionnel de l'année, avec son interprétation, à distance.</span>
+            <span class="tuile__lien">Découvrir →</span>
+            <span class="tuile__deco tuile__deco--papillon-haut-g"><img src="images/papillon-1.webp" alt=""></span>
+            <span class="tuile__deco tuile__deco--fee-bas-d"><img src="images/fee-verte-miroir.webp" alt=""></span>
+          </a>
+
+          <a class="tuile apparition" href="conseils.html">
+            <span class="tuile__cadre"><img src="images/rencontre-des-ames.jpg" width="1122" height="1402" alt="" loading="lazy" style="object-position:center 42%"></span>
+            <span class="tuile__titre">Mes conseils</span>
+            <span class="tuile__texte">Mes textes et articles : la rencontre des âmes, le miroir magique, se reconnecter…</span>
+            <span class="tuile__lien">Lire →</span>
+            <span class="tuile__deco tuile__deco--colombe-haut-d"><img src="images/colombe.svg" alt=""></span>
+            <span class="tuile__deco tuile__deco--papillon-bas-g"><img src="images/papillon-4.webp" alt=""></span>
+          </a>
+
+          <a class="tuile apparition" href="le-cabinet.html">
+            <span class="tuile__cadre"><img src="images/jardin-hortensias.jpg" width="1000" height="750" alt="" loading="lazy"></span>
+            <span class="tuile__titre">Cabinet &amp; contact</span>
+            <span class="tuile__texte">Le cabinet et son jardin, les questions fréquentes, l'adresse et le téléphone.</span>
+            <span class="tuile__lien">Découvrir →</span>
+            <span class="tuile__deco tuile__deco--rouge-gorge-haut-g"><img src="images/rouge-gorge.svg" alt=""></span>
+            <span class="tuile__deco tuile__deco--fee-bas-d"><img src="images/fee-verte.webp" alt=""></span>
+          </a>
         </div>
-
-        <!-- Don libre pour les personnes sans moyens -->
-        <p class="don-libre apparition">Pour les personnes qui n'en ont pas les moyens,
-           je reste ouvert au <strong>don libre</strong>.</p>
-
-        <!-- Lien vers la rubrique « Le soin à distance » -->
-        <p class="avertissement apparition">Les soins énergétiques ne remplacent en aucun cas un avis,
-           un diagnostic ou un traitement médical.</p>
       </div>
     </section>
 
     <!-- =========================================================
-         MES TARIFS : tous les prix au même endroit
-         ✏️ Si un prix change : le modifier ici ET dans la carte du soin, la FAQ
-            et les données en haut de la page
+         TÉMOIGNAGES (3 derniers) + lien vers la page complète
          ========================================================= -->
-    <section class="section section--tarifs" id="tarifs">
+    <section class="section section--temoignages2" id="avis">
       <div class="conteneur">
-        <!-- ✏️ Phrase de Michael, entre le don libre et les prix -->
-        <p class="citation tarifs__citation apparition">«&nbsp;Sois l'encre et la plume de ton cœur&nbsp;: dessine sur ton parchemin
-           la meilleure version de toi-même.&nbsp;»</p>
-        <h2 class="apparition">Mes tarifs</h2>
-        <div class="tarifs apparition" data-anim="haut">
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">Au cabinet, à Dax</h3>
-            <ul class="tarifs__liste">
-              <li><a href="#soins">Soin énergétique</a> <small>environ 1&nbsp;h</small><span class="tarifs__prix">50&nbsp;€</span></li>
-              <li><a href="#soins">Massage énergétique</a> <small>environ 1&nbsp;h</small><span class="tarifs__prix">65&nbsp;€</span></li>
-            </ul>
-          </div>
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">Formule couple</h3>
-            <ul class="tarifs__liste">
-              <li><a href="#soins">Soin simple en couple</a> <small>1&nbsp;h&nbsp;30 · pour 2 personnes</small><span class="tarifs__prix">90&nbsp;€</span></li>
-              <li><a href="#soins">Soin + harmonisation du couple et du foyer</a> <small>2&nbsp;h · pour 2 personnes</small><span class="tarifs__prix">140&nbsp;€</span></li>
-            </ul>
-          </div>
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">À distance, par visioconférence</h3>
-            <ul class="tarifs__liste">
-              <li><a href="#soin-a-distance">Soin à distance pour les douleurs</a> <small>30&nbsp;min</small><span class="tarifs__prix">30&nbsp;€</span></li>
-              <li><a href="#soin-a-distance">Soin en voyage chamanique</a> <small>support inclus&nbsp;: le conte illustré du voyage</small><span class="tarifs__prix">100&nbsp;€</span></li>
-            </ul>
-          </div>
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">Accompagnement émotionnel</h3>
-            <ul class="tarifs__liste">
-              <li><a href="#accompagnement-emotionnel">Coaching sur mesure</a> <small>chez moi autour d'un café, à domicile, à distance ou à l'extérieur</small><span class="tarifs__prix">40&nbsp;€<small>/heure</small></span></li>
-            </ul>
-          </div>
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">Initiations pour débutants</h3>
-            <ul class="tarifs__liste">
-              <li><a href="#votre-energie">Initiation à l'activation de l'énergie</a> <small>cours unique 1&nbsp;h&nbsp;30</small><span class="tarifs__prix">100&nbsp;€</span></li>
-              <li><a href="#votre-energie">Initiation à la magie blanche</a> <small>cours unique 1&nbsp;h&nbsp;30 · au cabinet ou en visioconférence · support de cours inclus</small><span class="tarifs__prix">150&nbsp;€</span></li>
-            </ul>
-          </div>
-
-          <div class="tarifs__groupe">
-            <h3 class="tarifs__titre">Pour les personnes qui n'en ont pas les moyens</h3>
-            <ul class="tarifs__liste">
-              <li class="tarifs__ligne-don"><span>✦ Tous mes soins et accompagnements</span> <small>je reste ouvert au don libre</small><span class="tarifs__prix">Don libre</span></li>
-            </ul>
-          </div>
-          <p class="tarifs__rdv"><a href="tel:+33774632371" class="bouton">📞 Prendre rendez-vous&nbsp;: <span class="sans-coupure">07&nbsp;74&nbsp;63&nbsp;23&nbsp;71</span></a></p>
-        </div>
-      </div>
-    </section>
-    <!-- Image « Comment se déroule une séance ? » (cliquer dessus l'ouvre en grand) -->
-    <figure class="seance-image apparition" data-anim="zoom" id="deroulement-seance">
-      <a href="images/deroulement-seance.jpg?v=3" target="_blank" rel="noopener">
-        <picture>
-          <!-- Téléphone : version allongée, avec le texte écrit plus gros -->
-          <source media="(max-width: 600px)" type="image/webp" srcset="images/deroulement-seance-mobile.webp?v=2" width="1024" height="3216">
-        <img src="images/deroulement-seance.jpg?v=3" width="1024" height="1536" loading="lazy"
-             alt="Comment se déroule une séance ? Tout commence par un échange sincère, d'âme à âme. Vous pouvez parler librement de ce qui vous amène, sans jugement. Au fil des années, j'ai accueilli de nombreuses histoires de vie, toujours uniques. Je les considère comme un trésor confié, et tout ce qui est dit reste confidentiel. Un choc émotionnel, une épreuve de la vie, un brouillard mental… peuvent créer des blocages dans les roues énergétiques que sont vos chakras. Mon travail consiste à les dénouer, avec douceur. Le soin se déroule le plus souvent habillé, dans une pièce chauffée l'hiver, et il se fait sur tout le corps. Le contact se fait avec votre accord : parfois à distance du corps, parfois en posant la main, en exerçant une légère pression ou en effleurant, selon ce qui est juste pour vous. Avec mes mains, j'aspire en douceur l'énergie négative. Au rythme de mon souffle, je la fais sortir par mes mains et ma respiration, je la chasse, un peu comme dans La Ligne verte, puis je tapote le sol du pied pour qu'elle retourne à la terre. Pendant une partie du soin, j'ai les yeux fermés : je suis en canal. Sur une musique espagnole, c'est comme une danse de mon corps avec les esprits qui m'entourent. Je suis à la fois concentré et en lâcher-prise, tout un paradoxe, qui me permet de ressentir les zones à travailler. Vous restez libre, à tout moment, de poser une question ou de signaler une gêne. Le soin se termine par un massage shiatsu, par pressions énergétiques : votre dos est comme votre armure, et il a besoin d'être touché par des points de pression pour dénouer les nœuds en profondeur. Chaque rencontre est unique, et j'adapte l'accompagnement à vos ressentis et à vos limites. Le cœur de ma démarche reste l'écoute, la discrétion et le respect de votre liberté, dans une démarche de bien-être qui ne remplace aucun avis, diagnostic ou traitement médical.">
-        </picture>
-      </a>
-      <figcaption class="seance-image__aide">Cliquez sur l'image pour l'agrandir</figcaption>
-    </figure>
-
-    <!-- =========================================================
-         POURQUOI VIENT-ON ME VOIR ? (juste sous « Comment se déroule une séance ? »)
-         Formulations prudentes : « accompagnement », pas de promesse de résultat chiffrée
-         ✏️ Les noms en gras sont les motifs de consultation
-         ========================================================= -->
-    <section class="section section--soins-pratiques" id="soins-pratiques">
-      <div class="conteneur">
-        <div class="encadre encadre--papillons soins-pratiques apparition" data-anim="zoom">
-          <h3>Pourquoi vient-on me voir&nbsp;?</h3>
-          <p class="encadre__intro">Voici les accompagnements que j'ai l'habitude de pratiquer, et pour lesquels on vient le plus souvent me voir&nbsp;:</p>
-          <ul class="encadre__soins">
-            <li>L'accompagnement des <strong>douleurs musculaires</strong>, des <strong>douleurs lombaires</strong>, de la
-                <strong>sciatique</strong>, des <strong>douleurs inexpliquées</strong> et des <strong>douleurs chroniques</strong>. Beaucoup de bénéficiaires ressentent un réel apaisement, parfois dès
-                la première séance.</li>
-            <li>L'accompagnement du <strong>stress</strong> et de l'<strong>anxiété</strong>, et pour retrouver un
-                <strong>meilleur sommeil</strong>.</li>
-            <li>L'accompagnement des <strong>migraines</strong>, des <strong>rages de dents</strong>, des <strong>tendinites</strong>,
-                de l'<strong>arthrite</strong>, de l'<strong>arthrose</strong> et des <strong>règles douloureuses</strong>.</li>
-            <li><strong>Coupeur de feu</strong>&nbsp;: l'accompagnement des brûlures, du <strong>zona</strong>, et des effets
-                de la <strong>radiothérapie</strong>.</li>
-            <li>L'accompagnement des <strong>kystes</strong>, et <strong>avant et après une opération</strong>&nbsp;:
-                pour préparer l'énergie du corps, puis favoriser une <strong>cicatrisation plus rapide</strong>.</li>
-            <li>La <strong>récupération des sportifs</strong>. Étant moi-même de grand gabarit, j'ai la force nécessaire
-                pour travailler en profondeur, y compris avec les <strong>sportifs de grand gabarit</strong>.</li>
-          </ul>
-          <p class="encadre__beneficiaires"><strong>Je n'appelle pas les personnes que je reçois mes clients, mais les bénéficiaires de mes soins.</strong></p>
-          <p class="encadre__rappel">Ces soins sont complémentaires&nbsp;: ils ne remplacent pas un avis, un diagnostic ou un traitement médical.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         3. UN SOIN DE L'ÂME (section mise en avant)
-         ========================================================= -->
-    <section class="section section--avant" id="soin-de-l-ame">
-      <div class="lueurs" aria-hidden="true"><span></span><span></span><span></span></div>
-      <div class="conteneur duo duo--inverse duo--image-grande">
-        <!-- Image : méditation cosmique sur la Lune (lesmainsmagiquesdax.com, Michael Manzano, thérapeute holistique) -->
-        <figure class="duo__photo duo__photo--grande apparition" data-anim="droite">
-          <div class="duo__image duo__image--jardin">
-            <img src="images/meditation-cosmique.jpg" width="941" height="1672" loading="lazy"
-                 alt="Un homme en méditation sur la Lune, vêtu d'un manteau vert brodé d'or, face à la Terre et au Soleil, entouré de fées, de papillons bleus et de cristaux. lesmainsmagiquesdax.com, Michael Manzano, thérapeute holistique">
-          </div>
-        </figure>
-        <div class="duo__texte">
-          <h2 class="apparition">Un soin de l'âme</h2>
-          <p class="apparition" style="--delai:.15s">Mon soin est énergétique, mais c'est aussi un soin de l'âme&nbsp;: il accompagne les
-             blessures de l'âme et vous aide à vous reconnecter à vous-même.</p>
-          <p class="apparition" style="--delai:.3s">À l'écoute de mon intuition, je vous offre une écoute empathique et active, et les
-             bons mots au bon moment.</p>
-        </div>
-      </div>
-
-      <div class="conteneur">
-        <!-- Encadré « Quand l'émotionnel… » avec son image à côté (lien du menu : #emotionnel-corps) -->
-        <div class="emotion" id="emotionnel-corps">
-          <figure class="emotion__image apparition" data-anim="gauche">
-            <img src="images/emotion-miroir.jpg" width="900" height="1125" loading="lazy"
-                 alt="Une femme se regarde dans le miroir, le cœur enfermé dans une cage ; sur ses épaules, un ange murmure « Je suis là, avance » et un petit démon « Tu n'y arriveras jamais »">
-          </figure>
-          <div class="encadre encadre--papillons apparition" data-anim="zoom">
-            <h3>Quand l'émotionnel se ressent dans le corps</h3>
-            <p><strong>À travers ma danse, en mouvement avec mes esprits qui me guident, j'accompagne avec douceur
-               le mal qui n'a plus lieu de rester accroché à vous. Je le guide pour qu'il retourne à la terre&nbsp;: je
-               l'aspire, puis je tapote du pied pour m'assurer que tout y retourne.</strong></p>
-            <p><strong>Chez moi, il y a une énergie… c'est magique. Vous y déposez vos bagages, vos peines, vos
-               douleurs. Je vous accompagne pour brûler les liens du passé, et vous reconnecter à une nouvelle
-               énergie, qui circulera plus librement.</strong></p>
-            <p>Les <strong>épreuves de la vie</strong> laissent parfois des traces. Une <strong>rumination</strong> qui tourne
-               en boucle, un <strong>brouillard mental</strong> qui ne se lève pas, une <strong>relation toxique</strong>, une
-               <strong>dépendance affective</strong>, des <strong>addictions</strong> en tout genre, ou une
-               <strong>hypersensibilité</strong> qui rend tout plus intense… Peu à peu, ces émotions forment des
-               <strong>nœuds énergétiques</strong>.</p>
-            <p>Ces nœuds viennent freiner les roues de l'énergie que sont vos <strong>chakras</strong>. Et nos chakras
-               ne se trouvent pas toujours là où on les imagine&nbsp;: il y en a partout dans le corps. C'est souvent
-               là que l'émotionnel se fait sentir, sous forme de tensions ou de douleurs.</p>
-            <p>Grâce à cette approche qui m'est propre, issue de mes initiations personnelles, <strong>j'accompagne le
-               soulagement des douleurs, quelle que soit leur nature</strong>. Le travail énergétique continue ensuite
-               d'agir plusieurs jours après le soin, pour que l'énergie circule de nouveau librement.</p>
-            <p class="encadre__article"><a href="corps-et-emotions.html">📖 Lire mon article&nbsp;: maladies et causes émotionnelles →</a></p>
-          </div>
-        </div>
-
-        <p class="citation citation--etroite apparition">Que ce soit sur le court, le moyen ou le long terme, mon accompagnement vous donne
-           des clés pour mieux avancer et retrouver une paix intérieure.</p>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         4. POURQUOI « HOLISTIQUE » ?  (bandeau photo avec effet parallaxe)
-         ========================================================= -->
-    <section class="bandeau" id="holistique">
-      <div class="bandeau__fond bandeau__fond--moine parallaxe" style="background-image:url('images/soin-a-distance.jpg')"></div>
-      <div class="conteneur conteneur--etroit">
-        <div class="verre apparition" data-anim="zoom">
-          <h2>Pourquoi «&nbsp;holistique&nbsp;»&nbsp;?</h2>
-          <p>Parce que c'est un soin global. Il ne s'adresse pas seulement à l'énergie du corps&nbsp;:
-             il fait aussi appel à votre équipe invisible, qui transmet parfois des messages
-             et aide à libérer des blocages émotionnels.</p>
-          <p>Mon énergie médiumique peut parfois guider l'échange et cibler la source
-             de vos blocages.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         4 bis. IMAGE « L'UNIVERS VIT EN NOUS » (entre le bandeau et Mes soins)
-         ========================================================= -->
-    <section class="section section--univers" aria-label="L'univers vit en nous">
-      <figure class="univers apparition" data-anim="zoom">
-        <img src="images/univers-vit-en-nous.jpg" width="900" height="1125" loading="lazy"
-             alt="L'univers vit en nous : un moine en robe orange pose la main sur le cœur d'une femme, entourés d'esprits de lumière, de spirales d'énergie et de bougies. lesmainsmagiquesdax.com, Michael Manzano, thérapeute holistique">
-      </figure>
-    </section>
-
-    <!-- =========================================================
-         ACCOMPAGNEMENT ÉMOTIONNEL (coaching sur mesure)
-         ✏️ TARIF : modifier le prix ci-dessous (et dans les données en haut de la page + la FAQ)
-         ========================================================= -->
-    <section class="section section--accompagnement" id="accompagnement-emotionnel">
-      <div class="conteneur">
-        <div class="encadre encadre--papillons accompagnement apparition" data-anim="zoom">
-          <h2>Accompagnement émotionnel</h2>
-          <p class="accompagnement__sous-titre">Pour traverser l'épreuve et devenir résilient</p>
-
-          <p class="distance__infos accompagnement__lieux">
-            <span class="distance__mode">☕ Chez moi, autour d'un café</span>
-            <span class="distance__mode">🏠 À domicile</span>
-            <span class="distance__mode">🌍 À distance</span>
-            <span class="distance__mode">🌳 À l'extérieur</span>
-          </p>
-          <p class="accompagnement__prix">Coaching sur mesure · <strong class="carte__prix">40&nbsp;€</strong>&nbsp;de&nbsp;l'heure</p>
-
-          <p>Il arrive que la vie nous mette à l'épreuve, et que l'on se sente bien seul face à ce que l'on traverse.
-             Je vous propose alors un temps rien que pour vous&nbsp;: un moment d'écoute, de douceur et de présence,
-             pour déposer ce qui pèse et retrouver, peu à peu, votre élan.</p>
-
-          <p>Mon accompagnement repose avant tout sur une <strong>écoute active et bienveillante</strong>, et sur une
-             <strong>présence réelle</strong>. Pas à pas, je vous apporte un <strong>soutien émotionnel</strong> profond,
-             pour vous aider à passer le cap et à devenir <strong>résilient</strong>.</p>
-
-          <p>Nous pouvons nous retrouver <strong>chez moi, autour d'un café</strong>, simplement pour échanger. Si vous le
-             souhaitez, je peux aussi vous <strong>tirer les cartes</strong>&nbsp;: elles sont un bel outil, un support pour
-             lire l'instant présent. Et l'instant présent nous ouvre des portes vers plusieurs chemins.</p>
-
-          <p class="accompagnement__intro">Selon vos besoins, l'accompagnement peut aussi se poursuivre avec&nbsp;:</p>
-          <ul class="encadre__soins">
-            <li>un <strong>soin énergétique</strong>&nbsp;;</li>
-            <li>un <strong>suivi régulier par téléphone</strong>&nbsp;;</li>
-            <li>des <strong>sorties à l'extérieur</strong>, pour renouer en douceur avec le monde.</li>
-          </ul>
-
-          <p>Je m'intéresse depuis longtemps à la <strong>psychologie</strong> et au <strong>développement personnel</strong>&nbsp;:
-             comprendre nos émotions, nos blessures, ces schémas qui se répètent dans nos vies, et ce qui nous aide
-             à nous reconstruire, à retrouver confiance et estime de soi. À cela s'ajoute ce que la vie m'a appris,
-             en expérimentant et en observant. Au fil des années, j'ai accompagné de nombreux
-             <strong>déblocages émotionnels</strong>, et je m'adapte, comme un caméléon, à chaque personne et à chaque situation.</p>
-
-          <p>Aider mon prochain, c'est ce que je fais au quotidien depuis de nombreuses années. Aujourd'hui, je mets
-             cette expérience à votre service pour vous offrir un <strong>soutien attentif et sincère</strong>&nbsp;: une
-             <strong>écoute active</strong>, de l'<strong>empathie</strong> et de la <strong>compassion</strong>, ainsi que
-             des <strong>conseils</strong> adaptés à votre situation, toujours dans le respect et la bienveillance.</p>
-
-          <p class="encadre__article"><a href="se-reconnecter.html">📖 Lire mon protocole&nbsp;: se reconnecter après un traumatisme ou l'isolement →</a></p>
-
-          <p class="citation">Une main tendue pour briser la solitude.<br>Et ma main, c'est mon cœur.</p>
-          <p class="accompagnement__rappel">Cet accompagnement ne remplace pas un suivi médical ou psychologique.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         5. ter LE SOIN À DISTANCE (visioconférence)
-         Illustration : moine en prière, bougies, esprits et spirale (visuel de Michael Manzano)
-         ✏️ TARIF : modifier la durée et le prix ci-dessous (et dans les données en haut de la page)
-         ========================================================= -->
-    <section class="section section--distance" id="soin-a-distance">
-      <div class="conteneur duo duo--inverse">
-        <figure class="duo__image duo__image--moine apparition" data-anim="droite">
-          <img src="images/soin-a-distance.jpg" width="941" height="1335" loading="lazy"
-               alt="Un moine en toge orange, un cœur lumineux sur le front, médite les mains jointes, entouré de bougies et d'esprits lumineux, une spirale d'énergie s'élevant de sa tête">
-        </figure>
-        <div class="duo__texte">
-          <h2 class="apparition">Les soins à distance</h2>
-          <p class="distance__infos apparition">
-            <span class="distance__mode">🌍 Par visioconférence</span>
-          </p>
-          <p class="citation apparition" style="--delai:.08s">« L'univers vit en nous. »</p>
-          <p class="apparition" style="--delai:.15s">Où que vous soyez, je peux aussi vous accompagner à distance, par visioconférence.
-             J'ai déjà une belle expérience de ces soins&nbsp;: j'ai soulagé des personnes jusqu'à l'île de
-             la Réunion, en Afrique, au Québec et en Amérique du Sud.</p>
-
-          <div class="distance__soin apparition" style="--delai:.22s">
-            <h3>Le soin à distance pour les douleurs <span><strong class="carte__prix">30&nbsp;€</strong> · 30&nbsp;min</span></h3>
-            <p>Le soin demande une petite préparation&nbsp;: je vous guide pas à pas dans les gestes que vous
-               allez vous-même poser sur votre corps. Il s'appuie sur le pouvoir d'auto-guérison qui est en vous
-               et, associé à mon énergie, il vous apporte un profond mieux-être.</p>
-          </div>
-
-          <div class="distance__soin apparition" style="--delai:.3s">
-            <h3>Le soin en voyage chamanique <span><strong class="carte__prix">100&nbsp;€</strong></span></h3>
-            <!-- Image : l'arbre de vie (dragon, aigle, cerf, fées, grotte de lumière) -->
-            <figure class="distance__image">
-              <img src="images/arbre-de-vie.jpg" width="1024" height="1536" loading="lazy"
-                   alt="Un arbre de vie aux racines dorées, au-dessus d'une grotte de lumière, entouré d'un dragon vert, d'un aigle, d'un cerf blanc, de fées, de papillons bleus et de cascades, sous un ciel de galaxies">
-            </figure>
-            <p>Une forme d'<strong>auto-soin guidé</strong>, avec une visualisation de voyage chamanique&nbsp;: au
-               centre de la Terre et dans la galaxie, avec de vrais ressentis corporels. C'est une
-               <strong>reconnexion à votre divinité</strong>, et la compréhension que nous sommes tous interconnectés.</p>
-            <p class="distance__support">📜 Un <strong>support vous est remis</strong>&nbsp;: le <strong>conte du voyage</strong>,
-               une histoire illustrée d'images.</p>
-          </div>
-          <p class="apparition" style="--delai:.45s">Renseignements et rendez-vous&nbsp;:<br>
-             <a href="tel:+33774632371" class="lien-tel">07&nbsp;74&nbsp;63&nbsp;23&nbsp;71</a></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         5. bis DÉCOUVRIR VOTRE ÉNERGIE (initiation)
-         Photo + effet « énergie des mains et esprits » (dessiné en CSS)
-         ========================================================= -->
-    <section class="section section--energie" id="votre-energie">
-      <!-- Titre « Initiations », au-dessus de l'image et du texte -->
-      <div class="conteneur">
-        <p class="rubrique-titre apparition"><span>✦ Initiations ✦</span></p>
-      </div>
-      <div class="conteneur duo">
-        <figure class="duo__image duo__image--esprits duo__image--energie apparition" data-anim="gauche">
-          <img src="images/voyage-interieur.jpg" width="941" height="890"
-               alt="Un personnage en robe rouge, assis en méditation dans une grande main ouverte, fait jaillir de la lumière de ses mains, entouré de fées et de papillons lumineux" loading="lazy">
-          <div class="esprits" aria-hidden="true">
-            <span class="energie-main energie-main--petite" style="--x:28.5%;--y:31%"></span>
-            <span class="energie-main energie-main--petite" style="--x:57%;--y:43%;--e:-1.5s"></span>
-            <span class="orbe" style="--x:12%;--e:-1s;--l:10s;--s:8px"></span>
-            <span class="orbe" style="--x:88%;--e:-5s;--l:9s;--s:7px"></span>
-          </div>
-        </figure>
-        <div class="duo__texte">
-          <h2 class="apparition">Découvrir votre propre énergie</h2>
-          <p class="citation apparition" style="--delai:.08s">« Je vous accompagne à devenir le capitaine de votre vaisseau,
-             pour votre voyage intérieur. »</p>
-          <p class="initiation__public apparition" style="--delai:.12s">✦ Initiations pour débutants ✦</p>
-
-          <h3 class="apparition" style="--delai:.15s">✋✨ L'initiation à l'activation de votre énergie</h3>
-          <p class="apparition" style="--delai:.18s">Chacun de nous porte en lui une lumière énergétique. Si vous ressentez
-             depuis longtemps des prédispositions, elles sont bien là, simplement endormies&nbsp;: il suffit de les réactiver.</p>
-          <p class="apparition" style="--delai:.19s">Au cours de cette initiation, je vous offre une <strong>harmonisation et une
-             activation de vos chakras</strong>, des exercices, des passes énergétiques, ainsi que des échanges autour
-             de la spiritualité et de la magie. C'est un <strong>cours unique d'1&nbsp;h&nbsp;30</strong>.</p>
-          <p class="apparition" style="--delai:.2s">Nous ne sommes pas tous destinés à en faire notre métier, et l'on ne
-             devient pas magnétiseur en une heure&nbsp;: c'est une initiation, pour découvrir votre propre pouvoir
-             énergétique et commencer à soulager vos proches par vous-même. Le but n'est pas que vous dépendiez de
-             moi, mais que vous deveniez <strong>autonome</strong>, au fil de votre évolution.</p>
-
-          <h3 class="apparition" style="--delai:.22s">🌙✨ L'initiation à la magie blanche</h3>
-          <!-- Image : la femme au chaudron magique entourée des élémentaux -->
-          <figure class="initiation__image apparition" style="--delai:.23s">
-            <img src="images/magie-blanche-chaudron.jpg" width="1254" height="1254" loading="lazy"
-                 alt="Une femme souriante remue un chaudron magique doré, dans un cercle de lumière, entourée des élémentaux : un gnome de la terre, une salamandre de feu, une fée de l'air et une ondine près d'une cascade. lesmainsmagiquesdax.com, Michael Manzano, thérapeute holistique">
-          </figure>
-          <p class="apparition" style="--delai:.24s">La magie la plus pure et la plus belle&nbsp;: celle qui n'a pas besoin de
-             formules magiques tirées des livres. <strong>La magie de la vie</strong>, pour manifester les
-             synchronicités que vous allez attirer.</p>
-          <p class="apparition" style="--delai:.25s">C'est un <strong>cours unique d'1&nbsp;h&nbsp;30</strong>, au cours duquel je vous dévoile une partie de mes secrets, afin que vous développiez votre propre magie.</p>
-          <p class="apparition" style="--delai:.255s">Cette initiation se fait au cabinet ou <strong>en visioconférence</strong>, où que
-             vous soyez. Un <strong>support de cours écrit</strong> vous est remis&nbsp;: il reprend l'essentiel de
-             l'initiation et les <strong>protocoles que j'utilise</strong>, pour que vous puissiez les retrouver et
-             les pratiquer chez vous, sans rien oublier.</p>
-
-          <!-- ✏️ TARIFS des initiations (à modifier ici, dans la FAQ et dans les données en haut de la page) -->
-          <ul class="tarifs-initiation apparition" style="--delai:.26s">
-            <li>✋✨ Initiation à l'activation de l'énergie <span><strong class="carte__prix">100&nbsp;€</strong> · cours unique 1&nbsp;h&nbsp;30</span></li>
-            <li>🌙✨ Initiation à la magie blanche <span><strong class="carte__prix">150&nbsp;€</strong> · cours unique 1&nbsp;h&nbsp;30 · aussi en visioconférence · support&nbsp;de&nbsp;cours&nbsp;inclus</span></li>
-          </ul>
-          <p class="apparition" style="--delai:.3s">Renseignements et rendez-vous&nbsp;:<br>
-             <a href="tel:+33774632371" class="lien-tel">07&nbsp;74&nbsp;63&nbsp;23&nbsp;71</a></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         TÉMOIGNAGES
-         ✏️ POUR AJOUTER UN TÉMOIGNAGE REÇU : copier le bloc modèle
-         ci-dessous dans <div class="temoignages__liste">, le remplir,
-         puis supprimer le paragraphe « temoignages__vide ».
-         Ne publier que de vrais témoignages, avec l'accord de leur auteur.
-
-         <figure class="temoignage">
-           <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-           <blockquote>Le texte du témoignage…</blockquote>
-           <figcaption><strong>Prénom</strong> · Ville · <span>Soin énergétique</span></figcaption>
-         </figure>
-         ========================================================= -->
-    <section class="section section--temoignages" id="temoignages">
-      <div class="conteneur conteneur--etroit">
         <h2 class="apparition">Vos témoignages</h2>
-        <p class="temoignages__intro apparition">Vous avez reçu un soin&nbsp;? Votre expérience peut aider d'autres
-           personnes à franchir le pas. Merci du fond du cœur pour vos mots.</p>
-
-        <div class="temoignages__liste">
-          <!-- Témoignage de Sansan reçu par le formulaire (22 novembre 2026), orthographe corrigée -->
-          <figure class="temoignage apparition">
+        <div class="temoignages2">
+          <figure class="temoignage2 apparition">
             <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>D'une bienveillance incroyable&nbsp;! Très doué, vraiment rien à dire&nbsp;! J'ai fait appel à lui à
-                 maintes reprises pour des douleurs du corps et de l'esprit, et j'ai été immédiatement soulagé après
-                 soin&nbsp;! Je conseille vraiment&nbsp;! Vous pouvez lui faire confiance et y aller les yeux
-                 fermés&nbsp;! Vraiment, je le recommande&nbsp;: pour moi, c'est le meilleur&nbsp;!</p>
-            </blockquote>
-            <figcaption><strong>Sansan</strong> · Oeyreluy · novembre 2026 · <span>Soin énergétique</span></figcaption>
+            <blockquote><p>D'une bienveillance incroyable&nbsp;! Très doué, vraiment rien à dire&nbsp;! J'ai fait appel à lui à
+               maintes reprises pour des douleurs du corps et de l'esprit, et j'ai été immédiatement soulagé après soin&nbsp;!</p></blockquote>
+            <figcaption><strong>Sansan</strong> · Oeyreluy</figcaption>
           </figure>
-
-          <!-- Témoignage de Cloclo reçu par le formulaire (17 novembre 2026), recopié tel quel -->
-          <figure class="temoignage apparition">
+          <figure class="temoignage2 apparition">
             <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Une très belle personne, à l'écoute, bienveillante et profondément humaine. On ressent beaucoup
-                 de douceur et de passion dans son approche. Je te souhaite beaucoup de réussite dans cette belle
-                 activité et te recommande pour ton sérieux et tes belles qualités humaines.</p>
-            </blockquote>
-            <figcaption><strong>Cloclo</strong> · Dax · novembre 2026</figcaption>
+            <blockquote><p>Une très belle personne, à l'écoute, bienveillante et profondément humaine. On ressent beaucoup
+               de douceur et de passion dans son approche.</p></blockquote>
+            <figcaption><strong>Cloclo</strong> · Dax</figcaption>
           </figure>
-
-          <!-- Avis Google de Morgane Fernandez (novembre 2026), recopié tel quel -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Google</p>
-            <blockquote>
-              <p>✨ Il y a des rencontres qui ne doivent rien au hasard… ✨</p>
-              <p>Mickaël est une belle âme, un être doté d'une sensibilité et d'une énergie particulières.
-                 À travers ses mains, son magnétisme et ses massages, il partage bien plus qu'un simple moment
-                 de détente&nbsp;: une véritable parenthèse de reconnexion, d'apaisement et d'harmonie.</p>
-              <p>Son univers est empreint de bienveillance, de spiritualité et de magie. Il possède ce petit
-                 quelque chose d'unique qui ne s'explique pas toujours avec des mots, mais qui se ressent.</p>
-              <p>Une belle personne, des mains en or et une âme lumineuse. Je vous invite à découvrir son
-                 univers, vous pourriez être agréablement surpris. 🦋🔮💗🙏🏼🌈</p>
-            </blockquote>
-            <figcaption><strong>Morgane F.</strong> · novembre 2026 · <span>Magnétisme et massage</span></figcaption>
-          </figure>
-
-          <!-- Témoignage de Cristina reçu par le formulaire (13 novembre 2026), orthographe corrigée -->
-          <figure class="temoignage apparition">
+          <figure class="temoignage2 apparition">
             <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>J'ai des douleurs au dos depuis des années. J'étais bloquée au niveau de l'épaule&nbsp;: une
-                 tendinite m'empêchait de lever le bras sans ressentir de douleurs atroces. Michael a réussi à me
-                 débloquer le bras et l'épaule, je peux enfin reprendre une vie normale. Ensuite, pour mon hernie
-                 discale qui est chronique, je le vois tous les 10 jours pour soulager cette zone de douleurs.</p>
-              <p>Passer entre les mains de Michael, c'est magique&nbsp;: il dégage une véritable énergie, il est très
-                 doux et puissant lors des massages aux huiles essentielles, qui agissent sur la durée de la journée,
-                 et j'ai récupéré un meilleur sommeil. Ses conseils sont toujours précieux et bienveillants.</p>
-              <p>C'est une personne chaleureuse qui donne beaucoup de sa lumière autour de lui. Il a changé ma vie
-                 après des années de souffrances. Il est un homme d'une humanité rare.</p>
-            </blockquote>
-            <figcaption><strong>Cristina</strong> · Dax · novembre 2026 · <span>Massage énergétique</span></figcaption>
-          </figure>
-
-          <!-- Avis Resalib de Gisèle N. (21 août 2026), orthographe corrigée -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <p class="temoignage__titre">Écoute &amp; bienveillance</p>
-            <blockquote>
-              <p>Curiste, j'ai fait appel à Michael pour des douleurs diverses (dos, cervicales, thyroïde, hanches,
-                 tendinite)&nbsp;: en gros, une multipathologie. Outre la bienveillance, l'écoute active et les
-                 échanges ouverts avec Michael, il a réussi à débloquer et dénouer plusieurs névralgies&nbsp;! Je suis
-                 repartie soulagée, avec 30 minutes de marche sans douleur au bas du dos.</p>
-              <p>J'ai bénéficié de soins de massage et de magnétisme efficaces. Je ne tarirai pas d'éloges à son sujet.
-                 Avec toute ma gratitude et mon plus profond respect 🙏🏾</p>
-            </blockquote>
-            <figcaption><strong>Gisèle N.</strong> · curiste à Dax · août 2026 · <span>Massage et magnétisme</span></figcaption>
-          </figure>
-
-          <!-- Avis Resalib de Martine J. (19 juillet 2025), orthographe corrigée -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Vu le 18 juillet. Michael inspire la confiance et la bienveillance. Je l'ai consulté pour des
-                 problèmes neurologiques, ça a fait du bien, je pense réitérer plusieurs séances. Je recommande
-                 vivement.</p>
-            </blockquote>
-            <figcaption><strong>Martine J.</strong> · juillet 2025</figcaption>
-          </figure>
-
-          <!-- Avis Resalib de Madeleine E. (17 juillet 2025), orthographe et ponctuation corrigées -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Pour ma part, j'ai trouvé Michael agréable et efficace. Je n'hésiterai pas à refaire une séance,
-                 étant douloureuse depuis plusieurs années. J'ai déjà fait des séances avec d'autres personnes, et je
-                 lui ferai confiance à nouveau si le besoin se fait à nouveau ressentir. Merci à lui.</p>
-            </blockquote>
-            <figcaption><strong>Madeleine E.</strong> · juillet 2025</figcaption>
-          </figure>
-
-          <!-- Avis Resalib de S. (10 juillet 2025), orthographe corrigée -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Michael est une personne bienveillante, à l'écoute, douce, et surtout il permet à la personne en
-                 demande de croire que les clés de son accomplissement sont en elle-même.</p>
-              <p>Je devais être opérée d'un kyste au pied. Je suis danseuse, alors très difficile pour moi de me
-                 mettre au repos forcé. J'ai connu Michael&nbsp;; je suis du Grand Est. Nous avons fait le soin à
-                 distance&nbsp;: il était dans la nature et moi à mon bureau. Le pouvoir de la visualisation m'a fait
-                 ressentir adossée au même arbre que lui. Michael m'a accompagnée afin que je fasse le soin moi-même,
-                 à travers nos énergies en symbiose. Un grand moment.</p>
-              <p>Plus de kyste, pas d'opération, et une compréhension que nous avons tous en nous les clés de
-                 l'autoguérison. C'était il y a 9 ans&nbsp;! Merci&nbsp;! Les yeux fermés, en pleine confiance,
-                 allez-y&nbsp;!</p>
-            </blockquote>
-            <figcaption><strong>S.</strong> · Grand Est · juillet 2025 · <span>Soin à distance</span></figcaption>
-          </figure>
-
-          <!-- Avis Resalib d'Élodie P. (30 mai 2025) -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Magnétiseur comme magicien. Merci Mika pour tes soins. Je recommande sans hésiter. Allez-y les
-                 yeux fermés.</p>
-            </blockquote>
-            <figcaption><strong>Élodie P.</strong> · mai 2025</figcaption>
-          </figure>
-
-          <!-- Avis Resalib de Morgane F. (13 mai 2025) — la même Morgane que l'avis Google -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Mickaël, c'est plus qu'un magnétiseur. C'est une belle âme, un ami cher, quelqu'un qui sait écouter
-                 sans juger et qui apporte un vrai apaisement rien que par sa présence. J'ai vu de mes propres yeux
-                 combien il peut faire du bien, soulager les douleurs, alléger les cœurs, remettre en mouvement ce
-                 qui était bloqué.</p>
-              <p>Il travaille avec le cœur, avec sincérité, et ça se sent. Je suis fière de le connaître, et encore
-                 plus de pouvoir dire que c'est mon ami. Si vous cherchez une aide profonde, un vrai soutien
-                 énergétique et humain, vous êtes entre de très bonnes mains. 🙏🏼❤️</p>
-            </blockquote>
-            <figcaption><strong>Morgane F.</strong> · mai 2025</figcaption>
-          </figure>
-
-          <!-- Avis Resalib d'Amira M. (3 avril 2025), ponctuation corrigée -->
-          <figure class="temoignage apparition">
-            <p class="temoignage__source">Avis Resalib</p>
-            <p class="temoignage__note" aria-label="Note : 5 sur 5">★★★★★</p>
-            <blockquote>
-              <p>Très bon magnétiseur, en présentiel ou à distance. Il pratique depuis des années, il a une très
-                 forte énergie et beaucoup d'empathie. À ma connaissance, il a soulagé beaucoup de personnes avec des
-                 pathologies lourdes. C'est une des rares personnes à venir en aide aux gens avec autant de cœur.
-                 🙏😊💚</p>
-            </blockquote>
-            <figcaption><strong>Amira M.</strong> · avril 2025</figcaption>
+            <blockquote><p>Une belle personne, des mains en or et une âme lumineuse. Je vous invite à découvrir son univers,
+               vous pourriez être agréablement surpris.</p></blockquote>
+            <figcaption><strong>Morgane F.</strong> · Avis Google</figcaption>
           </figure>
         </div>
-
-        <!-- Mention qui accompagne les témoignages (publiés tels qu'écrits par leurs auteurs) -->
-        <p class="temoignages__mention apparition">Ces témoignages sont retranscrits tels que leurs auteurs, bénéficiaires
-           des soins apportés par Michael Manzano, thérapeute holistique, les ont écrits. Les soins énergétiques sont
-           <strong>complémentaires</strong>&nbsp;: ils ne remplacent en aucun cas un avis, un diagnostic ou un traitement
-           médical, et ne doivent jamais conduire à arrêter un traitement en cours.</p>
-
-        <!-- Formulaire : ouvre la messagerie du visiteur avec le témoignage déjà rédigé -->
-        <form class="temoignage-form apparition" id="temoignage-form" novalidate>
-          <h3>Laisser un témoignage</h3>
-          <div class="temoignage-form__ligne">
-            <label>Prénom (ou initiales) *
-              <input type="text" name="prenom" required maxlength="40" autocomplete="given-name">
-            </label>
-            <label>Ville
-              <input type="text" name="ville" maxlength="40" autocomplete="address-level2">
-            </label>
-          </div>
-          <div class="temoignage-form__ligne">
-            <label>Soin reçu
-              <select name="soin">
-                <option>Soin énergétique</option>
-                <option>Massage énergétique</option>
-                <option>Soin à distance</option>
-                <option>Initiation à l'énergie</option>
-                <option>Autre</option>
-              </select>
-            </label>
-            <label>Votre note
-              <select name="note">
-                <option value="5">★★★★★ (5 sur 5)</option>
-                <option value="4">★★★★ (4 sur 5)</option>
-                <option value="3">★★★ (3 sur 5)</option>
-                <option value="2">★★ (2 sur 5)</option>
-                <option value="1">★ (1 sur 5)</option>
-              </select>
-            </label>
-          </div>
-          <label>Votre témoignage *
-            <textarea name="message" rows="5" required maxlength="1500" placeholder="Racontez votre expérience, ce que vous avez ressenti…"></textarea>
-          </label>
-          <label class="temoignage-form__accord">
-            <input type="checkbox" name="accord" required>
-            J'accepte que mon témoignage soit publié sur ce site (avec mon prénom et ma ville uniquement).
-          </label>
-          <button type="submit" class="bouton">✉️ Envoyer mon témoignage</button>
-          <p class="temoignage-form__retour" id="temoignage-retour" role="status" aria-live="polite"></p>
-          <p class="temoignage-form__info">Les témoignages sont lus avant d'être publiés, et ne sont publiés qu'avec
-             votre accord. Vous pouvez aussi m'écrire directement à
-             <a href="mailto:angedamourmichael@gmail.com">angedamourmichael@<wbr>gmail.com</a>.</p>
-        </form>
-      </div>
-    </section>
-
-    <!-- Bandeau lavande avec la phrase d'accroche -->
-    <div class="bandeau bandeau--fin" aria-hidden="true">
-      <div class="bandeau__fond parallaxe" style="background-image:url('images/lavande.jpg')"></div>
-      <p class="bandeau__phrase apparition" data-anim="zoom">Un soin pour le corps,<br>un soin pour l'âme</p>
-    </div>
-
-    <!-- =========================================================
-         MES CONSEILS (articles)
-         Pour un nouvel article : copier le bloc <a class="conseil"> entier
-         ========================================================= -->
-    <section class="section" id="conseils">
-      <div class="conteneur">
-        <h2 class="apparition">Mes conseils</h2>
-        <!-- TEXTE « La rencontre des âmes » (publié aussi sur Facebook) -->
-        <a class="conseil apparition" href="rencontre-des-ames.html">
-          <img src="images/rencontre-des-ames.jpg" width="1122" height="1402" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">La rencontre des âmes</p>
-            <p class="conseil__texte">Des âmes venues de loin qui se reconnaissent ici, sur Terre. Le temps est venu de nous tendre la main.</p>
-            <span class="conseil__lire">Lire le texte →</span>
-          </div>
-        </a>
-        <!-- CONTE « Le miroir magique de la fée et de l'elfe » (téléphone, jalousie et amour) -->
-        <a class="conseil apparition" href="miroir-magique.html">
-          <img src="images/miroir-magique.jpg" width="941" height="1672" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">Le miroir magique de la fée et de l'elfe</p>
-            <p class="conseil__texte">Un conte sur le téléphone, la jalousie et l'amour, avec un protocole en douceur sur 7 jours pour se retrouver, les yeux dans les yeux.</p>
-            <span class="conseil__lire">Lire le conte →</span>
-          </div>
-        </a>
-        <!-- ARTICLE « Se reconnecter après un traumatisme ou l'isolement » (protocole) -->
-        <a class="conseil apparition" href="se-reconnecter.html">
-          <img src="images/univers-vit-en-nous.jpg" width="900" height="1125" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">Se reconnecter après un traumatisme ou l'isolement</p>
-            <p class="conseil__texte">Un protocole en 10 points pour retrouver la sécurité, son corps et le lien aux autres, pas à pas.</p>
-            <span class="conseil__lire">Lire le protocole →</span>
-          </div>
-        </a>
-        <!-- ARTICLE « Maladies et causes émotionnelles : les auteurs américains » -->
-        <a class="conseil apparition" href="corps-et-emotions.html">
-          <img src="images/emotion-miroir.jpg" width="900" height="1125" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">Maladies et causes émotionnelles&nbsp;: les auteurs américains</p>
-            <p class="conseil__texte">Louise Hay, John Sarno, Bessel van der Kolk… Ce qu'ils disent du lien entre émotions et corps, et ce que la science en confirme.</p>
-            <span class="conseil__lire">Lire l'article →</span>
-          </div>
-        </a>
-        <!-- ARTICLE « Le monde des esprits » (photo de la cascade : un ami, au Tibet) -->
-        <a class="conseil apparition" href="monde-des-esprits.html">
-          <img src="images/esprit-cascade.jpg" width="900" height="1202" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">Le monde des esprits&nbsp;: au-delà des apparences</p>
-            <p class="conseil__texte">Les esprits vivent partout dans la nature. Saurez-vous voir l'esprit caché dans la cascade&nbsp;?</p>
-            <span class="conseil__lire">Lire l'article →</span>
-          </div>
-        </a>
-        <a class="conseil apparition" href="priere-cosmique.html">
-          <img src="images/priere-cosmique.jpg" width="941" height="1672" alt="" loading="lazy">
-          <div>
-            <span class="conseil__nouveau">Nouveau</span>
-            <p class="conseil__titre">Prière cosmique du 1<sup>er</sup> novembre</p>
-            <p class="conseil__texte">Allumer une bougie, ouvrir son cœur, et honorer ceux que l'on aime.</p>
-            <span class="conseil__lire">Lire la prière →</span>
-          </div>
-        </a>
-        <a class="conseil apparition" href="consoler-quelqu-un.html">
-          <img src="images/consoler-quelqu-un.jpg" width="941" height="1672" alt="" loading="lazy">
-          <div>
-            <p class="conseil__titre">Évitez de dire ces choses-là à quelqu'un pour le consoler</p>
-            <p class="conseil__texte">Cinq phrases qui blessent sans le vouloir, et ce qu'il vaut mieux dire à la place.</p>
-            <span class="conseil__lire">Lire l'article →</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         5 bis. QUESTIONS FRÉQUENTES (FAQ)
-         Chaque question est un bloc <details> : un clic l'ouvre.
-         ✏️ Si vous modifiez une réponse ici, la modifier aussi dans les
-         « données structurées » en haut de la page (partie FAQPage).
-         ========================================================= -->
-    <section class="section" id="faq">
-      <div class="conteneur conteneur--etroit">
-        <h2 class="apparition">Questions fréquentes</h2>
-
-        <div class="faq apparition" style="--delai:.15s">
-          <details>
-            <summary>Que se passe-t-il pendant un soin énergétique&nbsp;?</summary>
-            <p>Le soin énergétique est une séance globale d'harmonisation de l'énergie, d'environ une heure.
-               Chaque soin est unique&nbsp;: pendant la séance, je peux recevoir une gestuelle ou une vision en
-               accord avec chaque personne. C'est aussi un soin de l'âme, qui aide à libérer des blocages
-               émotionnels et à se reconnecter à soi-même.</p>
-          </details>
-
-          <details>
-            <summary>Pour quelles raisons consulter un magnétiseur à Dax&nbsp;?</summary>
-            <p>Pour le soulagement des douleurs, quelle que soit leur nature, et des tensions installées dans
-               le corps, mais aussi pour accompagner les blessures émotionnelles. Ces blessures se retrouvent
-               souvent dans le corps&nbsp;: le soin s'adresse aux deux.</p>
-          </details>
-
-          <details>
-            <summary>Quand ressent-on les effets d'une séance&nbsp;?</summary>
-            <p>Les résultats sont souvent rapides. Le travail énergétique continue ensuite d'agir plusieurs
-               jours après le soin.</p>
-          </details>
-
-          <details>
-            <summary>Quelle différence entre le soin énergétique et le massage énergétique&nbsp;?</summary>
-            <p>Le soin énergétique est une séance d'harmonisation de l'énergie. Le massage énergétique est un
-               massage drainant et profond, réalisé en douceur aux huiles essentielles de lavande, de CBD et
-               de camphre, et associé au travail énergétique.</p>
-          </details>
-
-          <details>
-            <summary>Combien coûte une séance&nbsp;?</summary>
-            <p>Le soin énergétique coûte 50&nbsp;€ et le massage énergétique 65&nbsp;€, pour une séance d'environ
-               une heure. À distance, par visioconférence, le soin pour les douleurs coûte 30&nbsp;€ pour 30&nbsp;minutes, et le soin en voyage chamanique 100&nbsp;€. Les initiations pour débutants sont chacune un cours unique d'1&nbsp;h&nbsp;30&nbsp;: 100&nbsp;€ pour l'activation de l'énergie et 150&nbsp;€ pour la magie blanche. Pour les couples, le soin simple coûte 90&nbsp;€ pour les deux (1&nbsp;h&nbsp;30), et la formule soin + harmonisation du couple et du foyer 140&nbsp;€ pour les deux (2&nbsp;h). L'accompagnement émotionnel, un coaching sur mesure, coûte 40&nbsp;€ de l'heure. Pour les personnes
-               qui n'en ont pas les moyens, je reste ouvert au don libre.</p>
-          </details>
-
-          <details>
-            <summary>Proposez-vous des soins à distance&nbsp;?</summary>
-            <p>Oui, par visioconférence, où que vous soyez&nbsp;: j'ai déjà soulagé des personnes jusqu'à l'île de
-               la Réunion, en Afrique, au Québec et en Amérique du Sud. Je propose deux soins à distance&nbsp;: le soin pour les douleurs, où je vous guide pas à pas dans les gestes à poser sur vous, et le soin en voyage chamanique, un auto-soin guidé avec une visualisation au centre de la Terre et dans la galaxie, de reconnexion à votre divinité.</p>
-          </details>
-
-          <details>
-            <summary>Comment prendre rendez-vous&nbsp;?</summary>
-            <p>Par téléphone, au <a href="tel:+33774632371">07 74 63 23 71</a>. Le cabinet se trouve au
-               3 rue des Peupliers, 40100 Dax.</p>
-          </details>
-
-          <details>
-            <summary>Le soin remplace-t-il un traitement médical&nbsp;?</summary>
-            <p>Non. Les soins énergétiques ne remplacent en aucun cas un avis, un diagnostic ou un traitement
-               médical, et n'impliquent l'arrêt d'aucun traitement en cours. En cas de problème de santé,
-               consultez un médecin.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         MON CABINET (aperçu : 2 photos + lien vers la page complète)
-         ========================================================= -->
-    <section class="section section--cabinet" id="cabinet">
-      <div class="conteneur">
-        <h2 class="apparition">Mon cabinet</h2>
-        <p class="cabinet__intro apparition">Je vous reçois au 3 rue des Peupliers, à Dax, dans un lieu chaleureux
-           et coloré, propice à la détente et au lâcher-prise.</p>
-        <div class="galerie galerie--accueil apparition">
-          <figure>
-            <img src="images/cabinet-1.jpg" width="1200" height="900" loading="lazy"
-                 alt="Le cabinet : deux tables de soin aux couvertures colorées, des tableaux aux murs et une fenêtre sur le jardin">
-            <figcaption>La salle de soin, ouverte sur le jardin</figcaption>
-          </figure>
-          <figure>
-            <img src="images/cabinet-2.jpg" width="1200" height="900" loading="lazy"
-                 alt="Le cabinet : tables de soin, tableau d'un arbre de vie et étagères décorées">
-            <figcaption>Un espace coloré, propice aux soins et à la clairvoyance</figcaption>
-          </figure>
-          <figure>
-            <img src="images/jardin-hortensias.jpg" width="1000" height="750" loading="lazy"
-                 alt="Le jardin du cabinet : massif d'hortensias roses et mauves">
-            <figcaption>Les hortensias du jardin</figcaption>
-          </figure>
-          <figure>
-            <img src="images/jardin-delphiniums.jpg" width="1000" height="750" loading="lazy"
-                 alt="Le jardin du cabinet : pieds-d'alouette violets et dahlias roses">
-            <figcaption>Pieds-d'alouette et dahlias du jardin</figcaption>
-          </figure>
-          <figure class="galerie__haute">
-            <img src="images/jardin-hibiscus.jpg" width="900" height="868" loading="lazy"
-                 alt="Le jardin du cabinet : grands hibiscus blancs au cœur rouge, lilas des Indes en fleurs violettes">
-            <figcaption>Les hibiscus du jardin</figcaption>
-          </figure>
-        </div>
-        <p class="cabinet__lien apparition"><a href="le-cabinet.html">📷 Voir le cabinet et son jardin →</a></p>
+        <p class="temoignages2__plus apparition"><a class="bouton" href="temoignages.html">Lire tous les témoignages →</a></p>
       </div>
     </section>
 
@@ -1360,7 +490,7 @@
             <p class="contact__reseaux"><strong>Suivez-moi&nbsp;:</strong>
               <a href="https://www.facebook.com/share/19wVv1EwdJ/" target="_blank" rel="noopener">Facebook</a>
             </p>
-            <p class="contact__reseaux"><a href="#temoignages">⭐ Laisser un témoignage</a></p>
+            <p class="contact__reseaux"><a href="temoignages.html#temoignages">⭐ Laisser un témoignage</a></p>
             <!-- Lien vers la page annexe « Mon cabinet » (photos du cabinet et du jardin) -->
             <p class="contact__reseaux"><a class="lien-cabinet" href="le-cabinet.html">
               <img src="images/cabinet-1.jpg" width="1200" height="900" alt="" loading="lazy">
@@ -1394,7 +524,7 @@
     <p class="pied__avertissement">Les soins énergétiques ne remplacent en aucun cas un avis,
        un diagnostic ou un traitement médical.</p>
     <p class="pied__liens">
-      <a href="consoler-quelqu-un.html">Mes conseils</a> · <a href="mentions-legales.html">Mentions légales</a> · © <span id="annee">2026</span> Les Mains Magiques Dax
+      <a href="conseils.html">Mes conseils</a> · <a href="mentions-legales.html">Mentions légales</a> · © <span id="annee">2026</span> Les Mains Magiques Dax
     </p>
   </footer>
 
