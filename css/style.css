@@ -1514,7 +1514,7 @@ figure { margin: 0; }
 }
 
 /* Menu complet seulement sur les grands écrans (sinon menu « burger »)
-   1400px : largeur minimale pour que les 9 liens tiennent à côté du nom (resserrés jusqu'à 1520px) */
+   1400px : largeur minimale pour que les 10 liens tiennent à côté du nom (resserrés jusqu'à 1660px) */
 @media (min-width: 1400px) {
   .entete { padding: 0 32px; }
   .menu-bouton { display: none; }
@@ -1945,6 +1945,16 @@ figure { margin: 0; }
 .encadre__soins strong { color: var(--lavande-fonce); }
 .section .encadre__beneficiaires { margin: 1.2em 0 .6em; text-align: center; font-family: var(--police-titre); font-size: 1.25rem; line-height: 1.45; }
 .section .encadre__rappel { margin: 0; text-align: center; font-size: .85rem; font-style: italic; color: var(--texte-doux); }
+/* Encadré « Important » (santé) sous « Pourquoi vient-on me voir ? » */
+.section .encadre__sante {
+  margin: 18px auto 0; max-width: 680px; padding: 14px 20px;
+  background: rgba(155, 135, 201, .1);
+  border: 1px solid rgba(155, 135, 201, .35); border-left: 4px solid var(--or);
+  border-radius: 12px; text-align: left;
+}
+.section .encadre__sante p { margin: 0 0 .5em; font-size: .93rem; line-height: 1.6; color: var(--texte); text-align: left; }
+.section .encadre__sante p:last-child { margin-bottom: 0; }
+.section .encadre__sante strong { color: var(--lavande-fonce); }
 
 /* Cadre « Quand l'émotionnel… » : fond clair lumineux, papillons bleus et petites fées
    (découpés dans l'image « Comment se déroule une séance ? ») */
@@ -2361,9 +2371,16 @@ figure { margin: 0; }
 @media (min-width: 700px) and (max-width: 1019px) { .tuiles > .tuile:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); } }
 @media (min-width: 1020px) { .tuiles > .tuile:last-child:nth-child(3n+1) { grid-column: 2; } }
 
-/* Menu complet resserré entre 1400 et 1519 px (9 liens) */
-@media (min-width: 1400px) and (max-width: 1519px) {
+/* Menu complet resserré entre 1400 et 1659 px (10 liens) */
+@media (min-width: 1400px) and (max-width: 1659px) {
   .entete { padding: 0 20px; }
   .menu a:not(.bouton) { font-size: .94rem; padding: 8px 8px; }
   .menu a:not(.bouton)::after { left: 8px; right: 8px; }
+}
+/* … et encore un peu plus entre 1400 et 1519 px */
+@media (min-width: 1400px) and (max-width: 1519px) {
+  .entete { padding: 0 14px; }
+  .menu a:not(.bouton) { font-size: .9rem; padding: 8px 6px; }
+  .menu a:not(.bouton)::after { left: 6px; right: 6px; }
+  .menu .bouton { margin-left: 4px; }
 }
