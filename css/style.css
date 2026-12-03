@@ -94,6 +94,9 @@ figure { margin: 0; }
   box-shadow: 0 10px 28px rgba(201, 164, 92, 0.45);
 }
 .bouton--petit { padding: 0.45em 1.2em; font-size: 0.95rem; box-shadow: none; }
+/* Bouton clair (SMS, e-mail) */
+.bouton--clair { background: #fff; color: var(--lavande-fonce); box-shadow: 0 4px 14px rgba(107, 90, 158, 0.15); }
+.bouton--clair:hover, .bouton--clair:focus-visible { background: var(--lavande-pale); color: var(--lavande-fonce); }
 .bouton--large { font-size: 1.25rem; padding: 0.9em 2em; }
 
 /* Reflet doré qui traverse le bouton toutes les quelques secondes */
@@ -1361,6 +1364,11 @@ figure { margin: 0; }
 .contact { display: grid; gap: 32px; }
 .contact__infos { text-align: center; }
 .contact__infos p { text-align: center; }
+/* Réservation par SMS ou par e-mail */
+.contact__infos p.contact__ou { margin: 1.4em 0 .6em; color: var(--texte-doux); }
+.contact__messages { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.contact__infos p.contact__delai { margin: .9em 0 0; font-size: .98rem; color: var(--texte-doux); }
+.contact__delai strong { color: var(--lavande-fonce); }
 /* Adresse et email : grandes cartes bien lisibles */
 .coordonnees { display: grid; gap: 14px; margin-top: 2em; text-align: left; }
 .coordonnees__ligne {
@@ -2238,6 +2246,8 @@ figure { margin: 0; }
 .rdv-bande p { margin: 0 0 1.1em; color: var(--texte-doux); }
 .rdv-bande__liens { margin: 1.1em 0 0 !important; font-size: .95rem; }
 .rdv-bande__liens a { color: var(--lavande-fonce); }
+.rdv-bande__messages { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
+.rdv-bande p.rdv-bande__delai { margin: .8em 0 0; font-size: .95rem; }
 
 /* ---------- Mes univers (accueil) : une tuile par thème ---------- */
 .section--univers2 {
