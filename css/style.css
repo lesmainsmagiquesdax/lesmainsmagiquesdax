@@ -2344,4 +2344,15 @@ figure { margin: 0; }
 .etapes-astro { margin: 0 0 1.4em; padding-left: 1.3em; }
 .etapes-astro li { margin: 0 0 .55em; line-height: 1.6; }
 .section .astro__rappel { font-size: .88rem; font-style: italic; color: var(--texte-doux); }
+/* Texte d'introduction de l'astrologie (« Depuis la nuit des temps… ») */
+.section .astro__intro {
+  margin: 0 0 1.2em; padding: 16px 20px;
+  font-family: var(--police-titre); font-size: 1.28rem; line-height: 1.6;
+  background: linear-gradient(180deg, #ffffff, #f6f0ff);
+  border: 1px solid #d6c6f3; border-radius: 18px;
+  box-shadow: 0 10px 26px rgba(107, 90, 158, .14);
+}
+.section .astro__intro strong { color: var(--lavande-fonce); }
+.section p.astro__intro { text-align: left; hyphens: manual; }
+@media (min-width: 900px) { .section--astrologie .duo { align-items: start; } .section--astrologie .duo > .duo__photo { margin-top: 8px; } }
 @media (max-width: 899px) { .section--astrologie .duo__texte h3 { text-align: center; } }
