@@ -1514,7 +1514,7 @@ figure { margin: 0; }
 }
 
 /* Menu complet seulement sur les grands écrans (sinon menu « burger »)
-   1400px : largeur minimale pour que les 8 liens tiennent à côté du nom */
+   1400px : largeur minimale pour que les 9 liens tiennent à côté du nom (resserrés jusqu'à 1520px) */
 @media (min-width: 1400px) {
   .entete { padding: 0 32px; }
   .menu-bouton { display: none; }
@@ -2356,3 +2356,14 @@ figure { margin: 0; }
 .section p.astro__intro { text-align: left; hyphens: manual; }
 @media (min-width: 900px) { .section--astrologie .duo { align-items: start; } .section--astrologie .duo > .duo__photo { margin-top: 8px; } }
 @media (max-width: 899px) { .section--astrologie .duo__texte h3 { text-align: center; } }
+
+/* Mes univers : la tuile seule sur la dernière ligne est centrée */
+@media (min-width: 700px) and (max-width: 1019px) { .tuiles > .tuile:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); } }
+@media (min-width: 1020px) { .tuiles > .tuile:last-child:nth-child(3n+1) { grid-column: 2; } }
+
+/* Menu complet resserré entre 1400 et 1519 px (9 liens) */
+@media (min-width: 1400px) and (max-width: 1519px) {
+  .entete { padding: 0 20px; }
+  .menu a:not(.bouton) { font-size: .94rem; padding: 8px 8px; }
+  .menu a:not(.bouton)::after { left: 8px; right: 8px; }
+}
