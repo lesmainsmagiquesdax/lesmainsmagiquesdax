@@ -2376,6 +2376,11 @@ figure { margin: 0; }
 .section p.astro__intro { text-align: left; hyphens: manual; }
 @media (min-width: 900px) { .section--astrologie .duo { align-items: start; } .section--astrologie .duo > .duo__photo { margin-top: 8px; } }
 @media (max-width: 899px) { .section--astrologie .duo__texte h3 { text-align: center; } }
+/* Soin + dégagement du mauvais œil (page Soins & tarifs) */
+.section--mauvais-oeil { background: linear-gradient(180deg, #f6f0ff 0%, var(--creme) 100%); }
+.section--mauvais-oeil .duo__texte h3 { margin: 1.2em 0 .5em; font-size: 1.45rem; text-align: left; }
+@media (min-width: 900px) { .section--mauvais-oeil .duo { align-items: start; } .section--mauvais-oeil .duo > .duo__photo { margin-top: 8px; } }
+@media (max-width: 899px) { .section--mauvais-oeil .duo__texte h3 { text-align: center; } }
 
 /* Mes univers : la tuile seule sur la dernière ligne est centrée */
 @media (min-width: 700px) and (max-width: 1019px) { .tuiles > .tuile:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); } }
