@@ -2386,8 +2386,8 @@ figure { margin: 0; }
 @media (min-width: 700px) and (max-width: 1019px) { .tuiles > .tuile:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); } }
 @media (min-width: 1020px) { .tuiles > .tuile:last-child:nth-child(3n+1) { grid-column: 2; } }
 
-/* Menu complet resserré entre 1400 et 1659 px (10 liens) */
-@media (min-width: 1400px) and (max-width: 1659px) {
+/* Menu complet resserré entre 1400 et 1719 px (11 liens) */
+@media (min-width: 1400px) and (max-width: 1719px) {
   .entete { padding: 0 20px; }
   .menu a:not(.bouton) { font-size: .94rem; padding: 8px 8px; }
   .menu a:not(.bouton)::after { left: 8px; right: 8px; }
