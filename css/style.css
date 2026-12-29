@@ -2290,6 +2290,8 @@ figure { margin: 0; }
 .tuile__titre { margin-top: 14px; font-family: var(--police-titre); font-weight: 600; font-size: 1.65rem; color: var(--lavande-fonce); text-align: center; }
 .tuile__texte { margin-top: 4px; font-size: .95rem; line-height: 1.55; color: var(--texte-doux); text-align: center; max-width: 30ch; }
 .tuile__lien { margin-top: 12px; font-weight: 700; color: #9c7631; }
+/* Soins mis en avant dans la tuile « Soins » de l'accueil (voyage chamanique, mauvais œil) */
+.tuile__soins { margin-top: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; font-weight: 600; font-size: 1rem; line-height: 1.4; color: var(--lavande-fonce); text-align: center; }
 .tuile__badge {
   position: absolute; top: 24px; left: 24px; z-index: 2;
   background: linear-gradient(135deg, #e6c26a, #c9a45c); color: #fff;
