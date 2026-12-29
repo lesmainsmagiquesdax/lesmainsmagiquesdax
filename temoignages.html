@@ -295,8 +295,12 @@
            <strong>complémentaires</strong>&nbsp;: ils ne remplacent en aucun cas un avis, un diagnostic ou un traitement
            médical, et ne doivent jamais conduire à arrêter un traitement en cours.</p>
 
-        <!-- Formulaire : ouvre la messagerie du visiteur avec le témoignage déjà rédigé -->
-        <form class="temoignage-form apparition" id="temoignage-form" novalidate>
+        <!-- Formulaire : le témoignage est envoyé directement par e-mail à Michael (service gratuit Web3Forms,
+             voir js/main.js). ✏️ La clé « access_key » est liée à angedamourmichael@gmail.com -->
+        <form class="temoignage-form apparition" id="temoignage-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="8d0fe58a-0f1d-4a63-8fa0-ecddb92d1ad2">
+          <input type="hidden" name="subject" value="Nouveau témoignage (site Les Mains Magiques Dax)">
+          <input type="hidden" name="from_name" value="Site Les Mains Magiques Dax">
           <h3>Laisser un témoignage</h3>
           <div class="temoignage-form__ligne">
             <label>Prénom (ou initiales) *
@@ -333,10 +337,12 @@
             <input type="checkbox" name="accord" required>
             J'accepte que mon témoignage soit publié sur ce site (avec mon prénom et ma ville uniquement).
           </label>
+          <!-- Case invisible anti-robots (seuls les robots la cochent) -->
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
           <button type="submit" class="bouton">✉️ Envoyer mon témoignage</button>
           <p class="temoignage-form__retour" id="temoignage-retour" role="status" aria-live="polite"></p>
           <p class="temoignage-form__info">Les témoignages sont lus avant d'être publiés, et ne sont publiés qu'avec
-             votre accord. Vous pouvez aussi m'écrire directement à
+             votre accord. Vos informations me sont transmises par e-mail et ne servent qu'à votre témoignage. Vous pouvez aussi m'écrire directement à
              <a href="mailto:angedamourmichael@gmail.com">angedamourmichael@<wbr>gmail.com</a>.</p>
         </form>
       </div>

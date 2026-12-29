@@ -263,50 +263,79 @@ if (avecSouris && !moinsAnimations) {
 
 
 // ---------- Formulaire « Laisser un témoignage » ----------
-// Ouvre la messagerie du visiteur avec le témoignage déjà rédigé.
-// ✏️ Adresse qui reçoit les témoignages :
-const ADRESSE_TEMOIGNAGES = 'angedamourmichael@gmail.com';
+// Le témoignage est envoyé directement par e-mail à Michael (angedamourmichael@gmail.com),
+// grâce au service gratuit Web3Forms : le visiteur n'a aucune messagerie à ouvrir.
+// ✏️ La clé Web3Forms est dans temoignages.html (champ caché « access_key »).
 const formTemoignage = document.getElementById('temoignage-form');
 
 if (formTemoignage) {
   const retour = document.getElementById('temoignage-retour');
-  formTemoignage.addEventListener('submit', (e) => {
+  const bouton = formTemoignage.querySelector('button[type="submit"]');
+  const texteBouton = bouton.innerHTML;
+  const afficher = (message, type) => {
+    retour.innerHTML = message;
+    retour.className = 'temoignage-form__retour ' + type;
+  };
+
+  formTemoignage.addEventListener('submit', async (e) => {
     e.preventDefault();
     const champ = (nom) => (formTemoignage.elements[nom].value || '').trim();
 
     // Vérifications simples, avec un message clair
     if (!champ('prenom') || !champ('message')) {
-      retour.textContent = 'Merci d\'indiquer votre prénom et votre témoignage.';
-      retour.className = 'temoignage-form__retour erreur';
+      afficher('Merci d\'indiquer votre prénom et votre témoignage.', 'erreur');
       return;
     }
     if (!formTemoignage.elements.accord.checked) {
-      retour.textContent = 'Merci de cocher la case pour accepter la publication.';
-      retour.className = 'temoignage-form__retour erreur';
+      afficher('Merci de cocher la case pour accepter la publication.', 'erreur');
+      return;
+    }
+    // Case invisible : seuls les robots la cochent. On ne leur envoie rien.
+    if (formTemoignage.elements.botcheck && formTemoignage.elements.botcheck.checked) {
+      formTemoignage.reset();
+      afficher('Merci beaucoup, votre témoignage a bien été envoyé ! 💜', 'succes');
       return;
     }
 
-    const etoiles = '★'.repeat(Number(champ('note'))) + ` (${champ('note')}/5)`;
-    const corps = [
-      'Nouveau témoignage pour Les Mains Magiques Dax',
-      '',
+    // Contenu de l'e-mail reçu par Michael (tout dans un seul texte, pour garder les accents intacts)
+    const texte = [
       `Prénom : ${champ('prenom')}`,
       `Ville : ${champ('ville') || '(non précisée)'}`,
       `Soin reçu : ${champ('soin')}`,
-      `Note : ${etoiles}`,
+      `Note : ${'★'.repeat(Number(champ('note')))} (${champ('note')}/5)`,
       '',
       'Témoignage :',
       champ('message'),
       '',
-      'J\'accepte que ce témoignage soit publié sur le site (prénom et ville uniquement).',
+      '✔ J\'accepte que ce témoignage soit publié sur le site (prénom et ville uniquement).',
     ].join('\n');
+    const donnees = new FormData();
+    donnees.append('access_key', champ('access_key'));
+    donnees.append('subject', `Nouveau témoignage – ${champ('prenom')}`);
+    donnees.append('from_name', 'Site Les Mains Magiques Dax');
+    donnees.append('name', champ('prenom'));
+    donnees.append('message', texte);
 
-    window.location.href = `mailto:${ADRESSE_TEMOIGNAGES}`
-      + `?subject=${encodeURIComponent('Témoignage – ' + champ('prenom'))}`
-      + `&body=${encodeURIComponent(corps)}`;
-
-    retour.textContent = 'Votre messagerie s\'ouvre avec votre témoignage : il ne vous reste qu\'à appuyer sur « Envoyer ». Merci beaucoup ! 💜';
-    retour.className = 'temoignage-form__retour succes';
+    bouton.disabled = true;
+    bouton.textContent = 'Envoi en cours…';
+    afficher('', '');
+    try {
+      const reponse = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: donnees,
+      });
+      const resultat = await reponse.json();
+      if (!reponse.ok || !resultat.success) throw new Error(resultat.message || 'Envoi refusé');
+      formTemoignage.reset();
+      afficher('Merci beaucoup, votre témoignage a bien été envoyé ! 💜 Je le lirai avec attention.', 'succes');
+    } catch (erreur) {
+      afficher('Désolé, l\'envoi n\'a pas fonctionné. Vous pouvez m\'envoyer votre témoignage '
+        + '<a href="sms:+33774632371">par SMS</a> ou <a href="mailto:angedamourmichael@gmail.com">par e-mail</a>.', 'erreur');
+    } finally {
+      bouton.disabled = false;
+      bouton.innerHTML = texteBouton;
+    }
   });
 }
 
